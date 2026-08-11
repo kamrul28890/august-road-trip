@@ -1,0 +1,944 @@
+<!doctype html><html><head><meta charset="utf-8"/>
+<title>Project Southwest 2026 - Expedition Roadbook</title>
+<style>
+:root{
+  --green:#2F4F3E; --tan:#C9A876; --rust:#B5541F; --sand:#F6F1E7; --ink:#222;
+  --line:#d9d0bd;
+}
+*{box-sizing:border-box;}
+@page{size:Letter; margin:10mm 12mm;}
+body{font-family:'Georgia','Times New Roman',serif; color:var(--ink); margin:0; background:#fff; font-size:10.5pt; line-height:1.4;}
+h1,h2,h3,h4{font-family:'Helvetica Neue',Arial,sans-serif; color:var(--green); margin:0 0 8px 0;}
+.page{padding:0 0 6px 0; page-break-after:always; position:relative;}
+.page:last-of-type{page-break-after:auto;}
+.cover{min-height:250mm;}
+.eyebrow{font-family:Arial,sans-serif; letter-spacing:2px; text-transform:uppercase; font-size:9.5pt; color:var(--rust); font-weight:bold;}
+.cover{background:linear-gradient(180deg,var(--sand) 0%, #fff 60%); display:flex; flex-direction:column; justify-content:center; text-align:center;}
+.cover h1{font-size:34pt; margin:10px 0;}
+.cover .sub{font-size:14pt; color:#555; margin-bottom:6px;}
+.cover .route{font-size:11pt; color:var(--rust); font-weight:bold; margin:18px 0;}
+.cover .meta{margin-top:40px; font-family:Arial,sans-serif; font-size:10pt; color:#666;}
+table.tbl{width:100%; border-collapse:collapse; margin:10px 0 16px 0; font-family:Arial,sans-serif; font-size:9.5pt;}
+table.tbl th{background:var(--green); color:#fff; text-align:left; padding:6px 8px; font-weight:600;}
+table.tbl td{border-bottom:1px solid var(--line); padding:5px 8px; vertical-align:top;}
+table.tbl tr:nth-child(even) td{background:#faf7f0;}
+.box{border-left:5px solid var(--green); background:#f4f7f4; padding:10px 14px; margin:10px 0; border-radius:3px; font-family:Arial,sans-serif; font-size:10pt;}
+.box.warn{border-color:var(--rust); background:#fbf1ea;}
+.box.urgent{border-color:#a3131c; background:#fdecec;}
+.box.info{border-color:#2f6f9e; background:#eaf3fa;}
+.box h4{margin-top:0; font-size:11pt;}
+.daybanner{background:var(--green); color:#fff; padding:12px 16px; margin:0 0 12px 0; font-family:Arial,sans-serif;}
+.daybanner .d{font-size:9.5pt; letter-spacing:1.5px; text-transform:uppercase; opacity:.85;}
+.daybanner h2{color:#fff; font-size:20pt; margin:2px 0;}
+.daybanner .stats{font-size:9.5pt; opacity:.9; margin-top:4px;}
+.mapgrid{display:flex; flex-wrap:wrap; gap:6px; margin:8px 0 14px 0;}
+.mapcard{display:flex; gap:6px; align-items:center; border:1px solid var(--line); border-radius:4px; padding:4px 6px; width:32%; font-family:Arial,sans-serif; overflow:hidden;}
+.mapcard .qr{width:34px; height:34px; flex:0 0 auto;}
+.mapcard .mc-body{min-width:0;}
+.mapcard .mc-name{font-weight:bold; font-size:8pt; line-height:1.15;}
+.mapcard .mc-link{font-size:7.3pt; color:#2f6f9e; text-decoration:none;}
+.mapcard .mc-note{font-size:7pt; color:#666; margin-top:1px;}
+.two-col{display:flex; gap:14px;}
+.two-col>div{flex:1;}
+.decision{background:#fff8e6; border:1px dashed #c9a227; padding:8px 12px; margin:8px 0; font-family:Arial,sans-serif; font-size:9.5pt; border-radius:3px;}
+.decision b{color:#8a6d00;}
+.stars{color:#c9a227;}
+.footer{margin-top:10px; font-family:Arial,sans-serif; font-size:8pt; color:#999; border-top:1px solid var(--line); padding-top:4px; display:flex; justify-content:space-between;}
+.toc a{display:block; font-family:Arial,sans-serif; padding:6px 0; border-bottom:1px dotted var(--line); text-decoration:none; color:var(--ink); font-size:11pt;}
+.toc .tocnum{color:var(--rust); font-weight:bold; margin-right:8px;}
+ul.tight{margin:4px 0; padding-left:20px;}
+ul.tight li{margin:2px 0;}
+.badge{display:inline-block; font-family:Arial,sans-serif; font-size:8pt; font-weight:bold; padding:2px 7px; border-radius:10px; color:#fff;}
+.badge.green{background:#2F4F3E;} .badge.rust{background:#B5541F;} .badge.blue{background:#2f6f9e;}
+</style></head><body>
+<div class="page cover">
+  <div class="eyebrow">Version 2.0 &middot; Compiled August 2026</div>
+  <h1>PROJECT SOUTHWEST 2026</h1>
+  <div class="sub">The Ultimate 5-Day Southwest USA Expedition Roadbook</div>
+  <div class="route">Las Vegas &bull; Valley of Fire &bull; Zion &bull; Bryce Canyon &bull; Capitol Reef &bull; Goblin Valley &bull;<br/>
+  Moab &bull; Arches &bull; Canyonlands &bull; Monument Valley &bull; Page &bull; Grand Canyon &bull; Sedona &bull; Phoenix</div>
+  <div class="meta">
+    Travel window: Friday Sept 11 &ndash; Wednesday Sept 16, 2026 &nbsp;|&nbsp; Travelers: 2 &nbsp;|&nbsp; Vehicle: Mid-size SUV<br/>
+    Start: Las Vegas, NV (Harry Reid Intl) &nbsp;&rarr;&nbsp; Finish: Phoenix, AZ (Sky Harbor Intl)<br/><br/>
+    Every stop below includes a scannable QR code that opens directly in Google Maps.<br/>
+    Facts (fees, hours, reservation rules) verified from official/park sources as of Aug 2026 &mdash; re-check anything
+    time-sensitive within 1-2 weeks of departure, since park rules and prices change without notice.
+  </div>
+</div><div class="page">
+  <div class="eyebrow">Contents</div>
+  <h2>Roadbook Contents</h2>
+  <div class="toc">
+    <a><span class="tocnum">01</span> Urgent &mdash; Book These Now</a>
+    <a><span class="tocnum">02</span> Time Zones &amp; Reservation Rules Quick Reference</a>
+    <a><span class="tocnum">03</span> Master Itinerary &amp; Hotel Plan</a>
+    <a><span class="tocnum">04</span> Budget (2026, Verified)</a>
+    <a><span class="tocnum">05</span> Day 0 &mdash; Friday Sept 11: Arrival</a>
+    <a><span class="tocnum">06</span> Day 1 &mdash; Saturday Sept 12: Las Vegas &rarr; Valley of Fire &rarr; Zion &rarr; Bryce</a>
+    <a><span class="tocnum">07</span> Day 2 &mdash; Sunday Sept 13: Bryce &rarr; Hwy 12 &rarr; Capitol Reef &rarr; Goblin Valley &rarr; Moab</a>
+    <a><span class="tocnum">08</span> Day 3 &mdash; Monday Sept 14: Arches &amp; Canyonlands (Moab base)</a>
+    <a><span class="tocnum">09</span> Day 4 &mdash; Tuesday Sept 15: Moab &rarr; Monument Valley &rarr; Page</a>
+    <a><span class="tocnum">10</span> Day 5 &mdash; Wednesday Sept 16: Page &rarr; Grand Canyon &rarr; Sedona &rarr; Phoenix</a>
+    <a><span class="tocnum">11</span> Emergency &amp; Medical Reference</a>
+    <a><span class="tocnum">12</span> Packing Checklist</a>
+    <a><span class="tocnum">13</span> Photography Quick Guide</a>
+    <a><span class="tocnum">14</span> Using the Companion Files (Google My Maps + Excel Tracker)</a>
+  </div>
+</div><div class="page">
+  <div class="eyebrow">Section 01</div>
+  <h2>Urgent &mdash; Book These Now</h2>
+  <p style="font-family:Arial,sans-serif;font-size:10pt;">This roadbook was compiled in <b>early August 2026</b> &mdash; about <b>six weeks</b> before departure.
+  A few things below are worth locking in early. Handle these first, in order.</p>
+
+  <div class="box warn">
+    <h4>1. Confirm hotel bookings for all 5 nights</h4>
+    Las Vegas (Sept 11), Bryce Canyon City (Sept 12), Moab &times;2 (Sept 13&ndash;14), Page (Sept 15). Small gateway
+    towns (Bryce Canyon City, Page) have limited inventory and September is still within the warm-weather peak season.
+  </div>
+  <div class="box warn">
+    <h4>2. Rental SUV</h4>
+    Book now if you haven't &mdash; mid-size SUV recommended for Monument Valley's dirt Scenic Drive and highway clearance.
+    Confirm one-way or same-return policy (you start in Las Vegas, finish in Phoenix &mdash; if you return the car in
+    Phoenix rather than Vegas, budget for a one-way drop fee).
+  </div>
+  <div class="box info">
+    <h4>3. America the Beautiful Annual Pass ($80)</h4>
+    Buy online in advance (recreation.gov or the NPS store) or at the first entrance station (Zion, Day 1). Covers
+    Zion, Bryce, Capitol Reef, Arches, Canyonlands, and Grand Canyon entrance fees. It does <b>not</b> cover
+    Valley of Fire, Goblin Valley, Dead Horse Point (Utah state parks) or Monument Valley (Navajo Nation, separate
+    fee system entirely).
+  </div>
+  <div class="box info">
+    <h4>4. Flights</h4>
+    Confirm: Chicago &rarr; Las Vegas (Traveler A) and Miami &rarr; Las Vegas (Traveler B) inbound; Phoenix &rarr; Chicago
+    and Phoenix &rarr; Miami outbound. Build in a buffer &mdash; Day 5 ends with a 6-hour driving day arriving into Phoenix,
+    so avoid booking a return flight before early evening.
+  </div>
+  <div class="box">
+    <h4>5-6. Two things to re-check 1-2 weeks before departure (not now)</h4>
+    <ul class="tight">
+      <li><b>Zion shuttle hours</b> &mdash; the schedule shifts on Sept 13, 2026 (right in the middle of your trip). Confirm
+      current hours at nps.gov/zion before Day 1.</li>
+      <li><b>Monument Valley / Southwest monsoon conditions</b> &mdash; July-Sept is monsoon season; the Valley Drive's dirt
+      washes can flash-flood and close with little notice. Check navajonationparks.org or call ahead the morning of Day 4.</li>
+    </ul>
+  </div>
+  <div class="footer"><span>Project Southwest 2026 - Expedition Roadbook</span><span>01 / Urgent Action Items</span></div>
+</div><div class="page">
+  <div class="eyebrow">Section 02</div>
+  <h2>Time Zones &amp; Reservation Rules &mdash; Quick Reference</h2>
+
+  <div class="box warn">
+    <h4>The time zone trap on this route</h4>
+    Your phone will auto-correct, but the clock changes <b>three times</b> and it will confuse your schedule if you don't
+    expect it:
+    <ul class="tight">
+      <li><b>Las Vegas, NV is Pacific Time.</b> Utah (Zion, Bryce, Capitol Reef, Moab) is Mountain Time. Driving from
+      Vegas into Utah on Day 1, you instantly <b>lose an hour</b> &mdash; 8:00am in Vegas becomes 9:00am the moment you
+      cross into Utah/Arizona airspace-time.</li>
+      <li><b>The Navajo Nation observes Daylight Saving Time</b> just like Utah, so Monument Valley stays on the same
+      clock as Moab &mdash; no change there.</li>
+      <li><b>Page, AZ and the rest of Arizona (Grand Canyon, Sedona, Phoenix) do NOT observe DST</b> and sit on
+      Mountain Standard Time year-round. Leaving Monument Valley for Page on Day 4, you <b>gain back an hour</b>
+      &mdash; useful, since it buys you extra daylight for Horseshoe Bend at sunset.</li>
+    </ul>
+    Net effect Day 4: Utah/Navajo Nation clock time and Page/Arizona clock time differ by one hour throughout your trip
+    (Sept 2026, before Utah falls back in November). Don't schedule a "tight" hotel check-in or dinner reservation
+    across that line without the buffer built in below.
+  </div>
+
+  <table class="tbl">
+    <tr><th>Park / Site</th><th>Reservation Rule (2026)</th><th>What To Do</th></tr>
+    <tr><td>Zion Canyon Scenic Drive</td><td>Shuttle mandatory whenever running (essentially all of Sept). Private
+      cars barred between Canyon Junction and Temple of Sinawava.</td>
+      <td>Park at Visitor Center/Springdale/Park &amp; Ride, ride the shuttle. $5/one-way if not on annual pass.</td></tr>
+    <tr><td>Bryce Canyon shuttle</td><td>Optional &mdash; you may self-drive the whole park.</td>
+      <td>Use your own car for pre-dawn sunrise viewpoints; shuttle doesn't run that early anyway.</td></tr>
+    <tr><td>Arches National Park</td><td>Timed-entry reservations were <b>dropped for 2026</b> &mdash; no reservation
+      needed.</td><td>Still arrive early (by ~8am): Devils Garden, Windows, and Delicate Arch (Wolfe Ranch) lots fill
+      and rangers close the road for 3-5 hrs at a time once full.</td></tr>
+    <tr><td>Monument Valley Scenic/Valley Drive</td><td>Navajo Nation fee raised Jan 2026: ~$10-15/person/day +
+      ~$15-20/vehicle for the 17-mile loop. Cash is safest. Does <b>not</b> accept the America the Beautiful pass.</td>
+      <td>Budget ~$45-65 for two people. Unpaved, rutted road &mdash; fine in a mid-size SUV in dry weather.</td></tr>
+    <tr><td>Horseshoe Bend</td><td>No reservation; $10/vehicle parking, first-come lot (~300 spaces).</td>
+      <td>0.6 mi (~20-25 min) walk each way on sand/slickrock to the rim. Budget 1-2 hrs total.</td></tr>
+    <tr><td>Grand Canyon South Rim</td><td>No timed entry; standard per-vehicle entrance fee, covered by annual pass.</td>
+      <td>Desert View and South Rim viewpoints are open access.</td></tr>
+  </table>
+  <div class="footer"><span>Project Southwest 2026 - Expedition Roadbook</span><span>02 / Time Zones & Reservations</span></div>
+</div><div class="page">
+  <div class="eyebrow">Section 03</div>
+  <h2>Master Itinerary &amp; Hotel Plan</h2>
+  <table class="tbl">
+    <tr><th>Day</th><th>Date</th><th>Route</th><th>Miles</th><th>Drive Time</th><th>Overnight</th></tr>
+    <tr><td>Day 0</td><td>Fri Sept 11</td><td>Arrive Las Vegas, meet up, settle in</td><td>&mdash;</td><td>&mdash;</td><td>Las Vegas</td></tr>
+    <tr><td>Day 1</td><td>Sat Sept 12</td><td>Las Vegas &rarr; Valley of Fire &rarr; Zion &rarr; Bryce Canyon</td><td>~285</td><td>~6h</td><td>Bryce Canyon City</td></tr>
+    <tr><td>Day 2</td><td>Sun Sept 13</td><td>Bryce &rarr; Hwy 12 &rarr; Capitol Reef &rarr; Goblin Valley &rarr; Moab</td><td>~355</td><td>~6h</td><td>Moab (night 1)</td></tr>
+    <tr><td>Day 3</td><td>Mon Sept 14</td><td>Arches (AM) + Canyonlands / Dead Horse Point (PM)</td><td>~120</td><td>~2h</td><td>Moab (night 2)</td></tr>
+    <tr><td>Day 4</td><td>Tue Sept 15</td><td>Moab &rarr; Monument Valley &rarr; Page (Horseshoe Bend sunset)</td><td>~275</td><td>~5h</td><td>Page, AZ</td></tr>
+    <tr><td>Day 5</td><td>Wed Sept 16</td><td>Page &rarr; Grand Canyon &rarr; Sedona &rarr; Phoenix</td><td>~365</td><td>~6h</td><td>Fly out (PHX)</td></tr>
+    <tr><td colspan="3" style="text-align:right;font-weight:bold;">Total road trip</td><td style="font-weight:bold;">~1,400 mi</td><td style="font-weight:bold;">~25h</td><td></td></tr>
+  </table>
+
+  <h3 style="margin-top:20px;">Hotel Plan</h3>
+  <table class="tbl">
+    <tr><th>Night</th><th>City</th><th>Why here</th><th>2026 budget estimate</th></tr>
+    <tr><td>Sept 11</td><td>Las Vegas</td><td>Recover from flight, early 6am start next day</td><td>$100-160</td></tr>
+    <tr><td>Sept 12</td><td>Bryce Canyon City</td><td>Steps from the rim for sunset and next-morning sunrise</td><td>$140-220</td></tr>
+    <tr><td>Sept 13</td><td>Moab</td><td>Best base for Arches / Canyonlands</td><td>$170-260</td></tr>
+    <tr><td>Sept 14</td><td>Moab</td><td>Same hotel &mdash; avoid packing twice</td><td>included above</td></tr>
+    <tr><td>Sept 15</td><td>Page, AZ</td><td>Puts you at the door for Horseshoe Bend at sunset</td><td>$150-220</td></tr>
+  </table>
+  <div class="footer"><span>Project Southwest 2026 - Expedition Roadbook</span><span>03 / Master Itinerary</span></div>
+</div><div class="page">
+  <div class="eyebrow">Section 04</div>
+  <h2>Budget (2 People, 2026 Verified Figures)</h2>
+  <table class="tbl">
+    <tr><th>Category</th><th>Estimated Cost</th><th>Note</th></tr>
+    <tr><td>Flights (ORD&harr;LAS, MIA&harr;LAS, PHX&harr;ORD, PHX&harr;MIA)</td><td>$1,000-1,800</td><td>Book early; prices climb closer to Sept</td></tr>
+    <tr><td>Rental mid-size SUV (5-6 days)</td><td>$450-700</td><td>Confirm one-way drop fee if returning in Phoenix</td></tr>
+    <tr><td>Fuel (~1,400 mi)</td><td>$220-280</td><td>Reservation-road fuel (Kayenta, Monument Valley) runs 10-20% above city prices</td></tr>
+    <tr><td>Hotels (5 nights, 2 people)</td><td>$700-1,050</td><td>&mdash;</td></tr>
+    <tr><td>America the Beautiful Annual Pass</td><td>$80</td><td>Confirmed 2026 price, covers all NPS entries on this route</td></tr>
+    <tr><td>Monument Valley entry + vehicle fee</td><td>$45-65</td><td>2026 fee increase; cash preferred; not covered by NPS pass</td></tr>
+    <tr><td>Horseshoe Bend parking</td><td>$10</td><td>Per vehicle, first-come</td></tr>
+    <tr><td>Food (5 days, 2 people)</td><td>$400-600</td><td>&mdash;</td></tr>
+    <tr><td>Parking, tolls, tips, misc.</td><td>$100-150</td><td>&mdash;</td></tr>
+    <tr><td style="font-weight:bold;">Estimated Total</td><td style="font-weight:bold;">$3,005-4,735</td><td></td></tr>
+  </table>
+  <p style="font-family:Arial,sans-serif;font-size:9.5pt;color:#555;">Track actuals against this in the
+  <b>Trip_Tracker.xlsx</b> companion file &mdash; Budget Summary tab.</p>
+  <div class="footer"><span>Project Southwest 2026 - Expedition Roadbook</span><span>04 / Budget</span></div>
+</div><div class="page">
+  <div class="daybanner"><div class="d">Day 0 &middot; Friday, Sept 11, 2026</div>
+    <h2>Arrival &amp; Meetup &mdash; Las Vegas</h2>
+    <div class="stats">Traveler A arrives from Chicago &middot; Traveler B arrives from Miami &middot; Time zone: Pacific</div>
+  </div>
+  <p style="font-family:Arial,sans-serif;font-size:10pt;">No driving today &mdash; this is a deliberate buffer day so a
+  delayed flight doesn't cost you the first morning of the road trip. Land, check into the Las Vegas hotel, eat, sleep.
+  Do <b>not</b> pick up the rental car tonight if avoidable &mdash; Day 1 starts at 5:45am and an extra night of
+  rental/parking fees is cheaper than a fatigued first driving day.</p>
+  <div class="mapgrid">
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB4klEQVR4nNVYsXEDMQyDfO6hDX7/sX4DaALmgE+RIpcihyJR8bZZkHoAAimvwXfrvL4NA38vvtbaZwHnnIO9TwK1/BjOcChiMBKZgFr538AiNraujY0bJ4Ha/t95HuIS9hEw+1d5Xj/GicE6AC4tVfO/gYFJFV3mrNkO1PKvWc77dR2Ad08/XsynZkDRgZp+4NzUkHAZKjg18ysbp0ESBwLInv4RSJgCnBHGVar7B3x8GQ5Iy7OaHzYGs6AhBFFCEx8NZOBdY2ZcsIu/SGMuu5zo7aOqz4FkC6UwtlG/RlX/NLnGKBTnW5VfCLJM5QP8CLbJL7PrkEtXMEBVfhFFkvYFP010lV+G0+cUzMg8F/Pz8TifsMeAuvjTdhYHsv3YL6arH8rKCfjGaCyjrr+BGms0/u+36OHzwtbMwbH/36MLZ231+jvGcsSnNTw/u/0RRlxpwpncnkjTHxht2vmNfxRUza9MnXQjsJba+kd8Pzwox6zp/29A52YGrWPssfJO1fOLkBBy87Xaf73Sct3hXS3XgWp/YQYsO4UfmYO69xfk6vJcXmyhVX6X1b8y+5x9w3ex/r2P0N6LujxMFOd/PPPD5JJHt0qhj7/SB3y4MsAV8Uf0Q5ObNvkoqJd//fP/Bz4A58KlslZPy+IAAAAASUVORK5CYII=" alt="QR to Harry Reid Intl Airport (LAS)"/>
+        <div class="mc-body">
+          <div class="mc-name">Harry Reid Intl Airport (LAS)</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Harry%20Reid%20International%20Airport%20Las%20Vegas%20NV">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB5ElEQVR4nNVYQW4jMQyjg73TP+j/nzU/oF/ABeWgp6IoCh52BwkyEQJaI5GUnWV8dZ3Xl2Hg34uvtfYB9l7nYK09gSI+bWCfc0xsETdQfK61gYfCWRsfwg208P/cj20C2scL+7d5fhc3lgg5RfrJ738ch2mTNAmSegfUwl9ewDvn93UAPr38c0kU8oJCH7uWP0yJaS4lIYuojG/IoaVhpRXzKE1+egd8H0Vnwt7UaeYvywApw6TCpWJ9NI4ghJrRQBrQxCcthELTB4f81fydygyDhClTLK6JT1rzDkmRJqjJTwU16GEndGtUrY+zhiWFOlmjXB/QkW4sbrwumm76D+VbFA07la89fCiehiwSb4hFF/n5QqB1+GwsRGSgn+Z8Qcw5IphaQXCoVOSnFA+KjQ77w9iyPzAPEH9GxJCBUOU/NCP3bUUjsO58QWZ76p6bsdEq/xF1hTmp0W1zM39Ev+HlTPlsT7r+o2h3mHOnS+Z9lT8If6arn89QzR9XV8xcvIro73+cNcY5Z4RV+WO/t1UDPTOg6Z8I+uiMU6NRQHf/jJv6TIBMsC7/GW+7xM/t9KR7flmk9pxcnqOP3+C8vo0LB4/O8+AjzVjt84tjCbNOnKjLf8z5JYukEXNALeKv//z/gb8JK7b/SO6+3gAAAABJRU5ErkJggg==" alt="QR to Las Vegas Hotel"/>
+        <div class="mc-body">
+          <div class="mc-name">Las Vegas Hotel</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=The%20Strat%20Hotel%20Las%20Vegas%20NV">Open in Google Maps &rarr;</a>
+          <div class="mc-note">Placeholder - swap for your actual booking</div>
+        </div>
+      </div>
+  </div>
+  <div class="box">
+    <h4>Tonight's checklist</h4>
+    <ul class="tight">
+      <li>Confirm rental car reservation and pickup counter/hours for 5:45am tomorrow</li>
+      <li>Buy the America the Beautiful Pass online now if not already done</li>
+      <li>Load offline Google Maps areas for Zion, Bryce, Moab, Monument Valley, Page, Grand Canyon, Sedona &mdash; cell
+      service drops out for long stretches on this route</li>
+      <li>Set alarms accounting for the Pacific &rarr; Mountain time jump tomorrow (see Section 02)</li>
+    </ul>
+  </div>
+  <div class="footer"><span>Project Southwest 2026 - Expedition Roadbook</span><span>Day 0 / Arrival</span></div>
+</div><div class="page">
+  <div class="daybanner"><div class="d">Day 1 &middot; Saturday, Sept 12, 2026</div>
+    <h2>Las Vegas &rarr; Valley of Fire &rarr; Zion &rarr; Bryce Canyon</h2>
+    <div class="stats">~285 mi &middot; ~6h driving &middot; ~13h total day &middot; Ends: Bryce Canyon City</div>
+  </div>
+
+  <table class="tbl">
+    <tr><th>Time</th><th>Activity</th><th>Notes</th></tr>
+    <tr><td>5:45-6:15am</td><td>Rental SUV pickup, Harry Reid Airport</td><td>Start with a full tank</td></tr>
+    <tr><td>6:15-7:20am</td><td>Drive to Valley of Fire West Entrance (55 mi)</td><td>PT &rarr; you're still on Vegas clock</td></tr>
+    <tr><td>7:20-9:10am</td><td>Valley of Fire scenic loop</td><td>See stop table below</td></tr>
+    <tr><td>9:10-11:35am</td><td>Drive to Zion South Entrance (135 mi)</td><td><b>Clock jumps forward 1hr</b> crossing into Utah (Mountain Time)</td></tr>
+    <tr><td>11:35am-12:15pm</td><td>Lunch, Springdale</td><td>Last easy food stop before Bryce</td></tr>
+    <tr><td>12:15-3:45pm</td><td>Zion Canyon shuttle + scenic drive</td><td>Shuttle mandatory this season &mdash; park at Visitor Center/Springdale</td></tr>
+    <tr><td>3:45-5:40pm</td><td>Drive to Bryce Canyon (85 mi)</td><td>&mdash;</td></tr>
+    <tr><td>5:40-7:30pm</td><td>Bryce Canyon sunset viewpoints</td><td>Bryce Point / Inspiration Point</td></tr>
+    <tr><td>7:45pm</td><td>Check in, Bryce Canyon City</td><td>&mdash;</td></tr>
+  </table>
+
+  <div class="two-col">
+  <div>
+  <h3>Valley of Fire Stops</h3>
+  <table class="tbl">
+    <tr><th>Stop</th><th>Time</th><th>Worth it</th></tr>
+    <tr><td>Visitor Center</td><td>10 min</td><td class="stars">&#9733;&#9733;&#9733;&#9734;</td></tr>
+    <tr><td>Elephant Rock</td><td>10 min</td><td class="stars">&#9733;&#9733;&#9733;&#9734;</td></tr>
+    <tr><td>Atlatl Rock (petroglyphs)</td><td>15 min</td><td class="stars">&#9733;&#9733;&#9733;&#9734;</td></tr>
+    <tr><td>White Domes</td><td>15 min</td><td class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</td></tr>
+    <tr><td>Rainbow Vista</td><td>10 min</td><td class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</td></tr>
+    <tr><td>Fire Wave</td><td><span style="color:#a3131c">skip</span></td><td>45-60 min hike, doesn't fit today</td></tr>
+  </table>
+  </div>
+  <div>
+  <h3>Zion Stops (via shuttle)</h3>
+  <table class="tbl">
+    <tr><th>Stop</th><th>Priority</th></tr>
+    <tr><td>Canyon Junction Bridge</td><td class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</td></tr>
+    <tr><td>Court of the Patriarchs</td><td class="stars">&#9733;&#9733;&#9733;&#9734;</td></tr>
+    <tr><td>Big Bend</td><td class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</td></tr>
+    <tr><td>Temple of Sinawava</td><td class="stars">&#9733;&#9733;&#9733;&#9734;</td></tr>
+    <tr><td>Zion-Mt Carmel Tunnel (drive-through)</td><td class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</td></tr>
+    <tr><td>Checkerboard Mesa</td><td class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</td></tr>
+  </table>
+  </div>
+  </div>
+
+  <div class="mapgrid">
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMQAAADEAQAAAADo3bPGAAACRUlEQVR4nNVYUarcQAzTDP3X3CD3P1ZuIJ/ARfa2H+WVQvFAm4/dTQIRsmVL2ZX4+oj9mxvAv31nrXUiEH2+1sLxJUzjMBN4zrNw4iyKobq0R3G+AYs4SKx4EYjHxBYv4PjQAg4jz3uE89dP23+8k5ACC+DTMJjFQTKTpEQyKSmzLmkWZ6U5/HIxAL7TfHyYFmA+BC23zGE++ABkkzIE0t8ax5E5KeX6iUgxzWoP4yQKyN1XEqpzXeBjAJXiigoJ3qib3A/PD10zc7EQ5utmGqLgPrlLVbgL/VHSTQJoVacSntj5uvUSMCNV2UzPmHsUZyUQRw/eB4qTbUMc91N4RCV5ZytriEoGF/RGGqP2qE8FMXGjP25OTamsBPO6snfwQ2uFKv/gnbolSmze16bj+l3Qm/1T5wUeRAbo88hxvQluuyezeNhVSw97HAfldrXmaq12n/Yozu6HnhW5ksoIvFSe6ZzY+9orFF5zXqb0Jr3hp6Uzz6cFURN1pT9072tEZYiOWRd8W/aC8iGTgrJh9zCO3A7PqVNIQbSF72GcdNdNyAVzvPokkT2Mg4qGtbCLSonugt6S5UHtor3tMm/kt+zG9OYuO0o73r6w39iMKvfC0Wc8H8Bz2mPaNmQZGE433hdYQ2q1pdXgaKVxveFTuE4IjgfVon3jfQ4dd8t/6vtGPnBydxTtt4eyofH52fXJl69OkhEMJwXO+0/zsft4g7LH9VJ/0sm90qI3gZU+jfPzfdtRB/6TQgfIYMzneHx1/Kf/i30HH48LfDfhnQ4AAAAASUVORK5CYII=" alt="QR to Valley of Fire Visitor Center"/>
+        <div class="mc-body">
+          <div class="mc-name">Valley of Fire Visitor Center</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Valley%20of%20Fire%20State%20Park%20Visitor%20Center%20Nevada">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMQAAADEAQAAAADo3bPGAAACSElEQVR4nNWYUY4bMQxD6UH/5RvM/Y+VG1AnUPHkXfRn+ycD7QTxIA4wjCSSkrNKP1/5/OUL6d/+Zq21d65ce23t3NJmS7M4qqgKV5QUkqOKDxUej3Rtxc5V5fB2LvWWZnF+9brTSr3esV2kTndwspZUucK5vOMCjroYilKxnApdqM8ikhPAnyul+EzHwyULGkC8iugtz+ctFBHcFDYLux7HiXAAQFUCDUkR8/GYcCQbgcKHcm8/0zh2CQw+mYwR2TTOA9l2bUhm1Vs7VYhW43wLN8GIAZODEOX5vFF8MMicQWDnRn2qeHz0C/pZdYPXxa8/JLDkguLzviP4ZljdtiaHjXou1AfZnB53jBQyXMDxsThjbwQH4yjXM4xT/fuDMATP8B3S94ziPNpJuqysqFS+og+9vqDTgG1UqYnXBByvz4PFoJ93cV+f2ksG+BnF0bHn79bT1bpRHxXNh/pD7k4cBBz3nVUrUrWVoX7LrKuG52uRqHYao6DWj+KGfsyKalzgkcKefp9pnMB5jFZBwXwIytM4MsKhCfWgGAwKN/wtaKjtP8e2u0lcyFsdQzMwGAFx3dCPAOLh8TW+nenK834djKCQgLVDuzK/qQceHt7Wc8bTC3MvfZSGemI5pLvBg4IKPXv0QZUT0Hzenj5vdwda2gqlQxsKPhfOc3WsmhL12HhFp6L03dqadF+7voHjE1QPJByz5uN5zi1TWt0SPp8oernGz/WlrVr+iP8NUm92D9K476i185WxNm88wtN9Wz9f/+n/Yr8B4Dj43DVSgKEAAAAASUVORK5CYII=" alt="QR to Elephant Rock"/>
+        <div class="mc-body">
+          <div class="mc-name">Elephant Rock</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Elephant%20Rock%20Trailhead%20Valley%20of%20Fire%20State%20Park">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB4ElEQVR4nNVYQW4jMQyji96pH8z/nzU/oF/AgvIssIegaAsdWieZJEIgSxRFa7KMV2u/vTQDv8++1irktVcBtY9hzj9twMC+gLX3VW0YzGsVqoQLACvlSB5T/t/7ukGt5FDL9dM4P7EzGaxaoJe+8Ptvxe8U9cZlpMauGMb8L6+E///aAO8p/3AW+102KMagOf8EKJOQCUr5PulfifuohGgocHE0ftGdAW3ByHaj/tmYULBzhTTpH2CWoNQgD2HO/1s2EHBD2GFmsYpz/IcTPsxgQ4c+StEH8Vc49DyzETFdXzT2YVHDr1H+IwU9sByihk+D/s2H8ikBGqJR/KXELGabdFg+jfav0cR3Ym/t0XD8jv4wzsOgbubh/tU/+qce4/rJhoZKDin0LP8R5geh0IeN1iw+boKGRbKpYDTKH4XvPWZl0IoWjeozIwzBvXE6EjHLHzMR51RBTuEUeFZ/HIVu/oeimtUfqoEP+w/4TdpB/zyK3M8zSMzqvyNoyB6Zfp5Uhuc3RTiP/jM7jtYXPTx0e6XPeg6axMfPEXlU6HTzaH+xhU0njx5Hx/wv12buX6DCduGO9bqH718MlcC9b6CuS4PzFY/oRBtOGw/rG54DLL2bUTHH8ST+eLX+zP8DH8Y5tHWwrXGgAAAAAElFTkSuQmCC" alt="QR to White Domes"/>
+        <div class="mc-body">
+          <div class="mc-name">White Domes</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=White%20Domes%20Trail%20Valley%20of%20Fire%20State%20Park">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB6ElEQVR4nNVYuXEDMRADNcrBDtR/WdcBWAE82JMjKzMCm6M5UQyW+2CxOC3j0zqPj8fA3ztfa+21F9bC2ch2rV20Txs43mYuuHgfFONaGyJ0ROriNQflvL2uhReuAyz+xs7P9ZyntqEDLul07cN0PjCzp8AcqGV/eQHvnLzXAXj1/M+iBZCi3wc1/2FCMGRBASZJqZcfhB8EDU3Ef1FE075hMFFY4nhv9PLzBLx8trCntN6bCaaZfxJOBzOlECQ264ukJhg1c0GKW62vx30lDssJxNX6UtO+0wNBjhNJ0b7eWbHTCHS+q/inNe5Po8V6uX+VvDiNmwJkW8Q/0lVSJkyAGf5s15fk/Qh45ib27D9wcHSES2eFmUOkp9m/nslyk2iiQcpd5J8FzdjlNrBxfBJDEZ8SA3slkLCnmv4jc0XD+cN1IaIyvzmIVCwHR9POTfxwX4I3HdhoxjvUzT8mR7PP7EKVHzT0qfDoXQWFpbv6SjE95HYrlaZ9x3hypGG3TPgiPyBwR25RMpWLRmmV9RvSBvMjGqg6v3Arw5E+Hn3b5X/OhB9sZjK67T/xrcqnE0YodvUto4Am9UH/DJsiP2TxtXHWznDcOHlPqr+/kLdQjNxVlT9xk0LwGWYYGVd8P8Kn9W/+H/gChUan4IKPaDUAAAAASUVORK5CYII=" alt="QR to Rainbow Vista"/>
+        <div class="mc-body">
+          <div class="mc-name">Rainbow Vista</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Rainbow%20Vista%20Valley%20of%20Fire%20State%20Park">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKQAAACkAQAAAAAxzrjsAAABq0lEQVR4nM1XsW0DQQyjHumpDW7/sW4DagIFlFMESFIEUZE3/PZdQespkidH4+tVzzebwP/YjYiMQKLm08sVXHaDCCBb/tq99BSRKLUS5ZK9XGNHQFwm8qOLf8d9m3sCOqVUbuE+QAtiA30uJS8XcKMD4KeNAnj/jot+XaJIynLo1gYuBQygGqSaoHb61gV2hslFqqAFH6OnYLdu3jbGRr1owiJgQ6Rp1goP6DbFbhxdKekH2MCFrFhnQ9t3jSU9oOWbX0Ox1bFVryBz4Kr3+KXYxLQNbZK3cDF6mAs2xg6/DRdqq1lxzp8lv3WhWOWGZYd+i/D8UC/MxCsZHDxOniV+OSecf4LWBXZwJdfqXJCDZxS3we8BFMpGKuy85A6/cuKaX6ttvLHlN9hlDp1JCafaDi45yfMaSbhzXjxWwo1j7aLSWUyt8EtHr+EsYxe8orMHUyCOqsbTI+W9+aGgFOh5R7kyP/CVaHPODxsrPn5mngSJTOigwt3bmvsYPROUJ7+7wu/b3C8S9+AWolN78yTPLa8O2kzs5C8sWZ9q7hkn3jZ09s3mP/6f9Q7FhkLrPlSo4gAAAABJRU5ErkJggg==" alt="QR to Hurricane UT Fuel Stop"/>
+        <div class="mc-body">
+          <div class="mc-name">Hurricane UT Fuel Stop</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Chevron%20Hurricane%20Utah">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMQAAADEAQAAAADo3bPGAAACPklEQVR4nNVYSQ7kQAgzUd/ND/L/Z+UH8AJGptJzmOUG0kwOnUpFigUY42or/PnK6y8vgH/7jZm5wTxhlu6ecG1hFgfFKkLZI4NRVdFbMR6puRYRCYenJ87WNYrz6d/wMiIs0uHha5W7E4KBscADg436hMpCaq3lQn2sDOAvmwnwmcaBPnzjwY0wAs+BzfG8RbMNpKiNQ2xM5w0FsgQUiIJABYYax6mOhwTBKogCETEfT1WE6KxQOnt65EI8RWWOCqUEpKhiHgfBr6gpbeoisSGm9YB43A35pJvBEZmocX1DV6YgtrGXXawFvkGNE/GqjWB0m+cbS03ao0clOu3DDV6fVg19Pr64C3qgrKk0EgGqf6pn6zWMQ31WSqPRfaY4Nvqn1KK6lTqnBUjPMR8PW9kaQhjK3YJeV2cuWhGgVlL2VvoHKhCl24qp67Wi11RdujA8uqBixXh9wHaIGgfR85QyIzHu38Lbi/iD9LKkVco2XKM4EIdVH9kqSUNQQrowF6rseN4XNm4YbX4uSAnaF2gwiHRtRRb4pt4MMU2MlhKE9mIch1/zqwVKQy829K1CY40dhsxC+8UVv6O0CUHN1MIz798upCGYqo26B5DH5r1wLlEwPURfdej7Rt7EgeayDIiG6sL8+eCcfyqd8GQqLOfSeY4/iSCYMxmuaRy0gdNCnz/noHG+fV40fw9yzpBec+tcr7ngQD2w8gUcHMnpGSfJac+r0RrT8aR1W6ZXnpNwQl2bG+dt/H79p/+L/QCHntYOyfe5xQAAAABJRU5ErkJggg==" alt="QR to Zion Canyon Visitor Center"/>
+        <div class="mc-body">
+          <div class="mc-name">Zion Canyon Visitor Center</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Zion%20National%20Park%20Visitor%20Center%20Springdale%20UT">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKQAAACkAQAAAAAxzrjsAAABq0lEQVR4nNWXQaocMQxEn4bZl2/Q9z9W36B8AoVy/0UgP4EhWiSGGSwtCiE9S+pqfj379Y0T/g1vVa1Viw171zEHdGl1q4WFconpv9d9Q4lt2F24epUm8vA+/xdbojesjxVef/BuuFlfolO6bXTrujeijzmgW12gnxwbdE/wkIMssENDd3uGM0WS5vkxwhkdXuUOvrTVeCLeF1X3BdtKahfomqgb7YT5YBDjRD0R74XXRRdC6RKbof7gtrHdT9UY4sEnCwoYhws0o9sh4CCc5HYYnuGXB1+dJFhmhl85DfhBF+vkeyS/SoS40ylTtJG6vSCZpSnuhrVUM++iT7BuUrfcp+rmqHY4y5PzWH4dHgLb0Rzi94Uu+To9xwtlaAz1HZm8hSw+jqUZfjmNN4uDI3ouE3O+oVi40N5L+1OF12/i7TyHPIbMN2d4zPBAZuYZm0nzcQ31s25JCZk0sxl+69kfXNZ6GMMz+68SZ4mVJgHeI3vq++yT1bW0XXTV55F9dx5vL+QrWXhKOLfF995emDsVnNvX/TWEHpzHeNi9sgCLO75rYJ+s/+w76wd2p0h3xkbd/gAAAABJRU5ErkJggg==" alt="QR to Springdale Lunch"/>
+        <div class="mc-body">
+          <div class="mc-name">Springdale Lunch</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Springdale%20UT%20restaurants">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB6UlEQVR4nNVYMW4DMQyji+z0D+7/z7of0C9gQSVDgWYrC7QeLoYGWaYoSs4y3q3z8dYM/D37Wmufs9bCPthn7RiK/ulARAjiumGNoeX/ASxiUzj7vnLSjqGMG4F1CTpn/cjP9/WY7zGExRuXl3csxfgtYIGXceHEfQwt/8tr4PmyDsC75R/OgiVaNhj62Or5J8B4h83ZAWz6h2BK2ecUETmm518iLFOmnbMCVNG/Iad8nT2pwaiJD8GgL3FEYjZVfOCwRgEn1E89N+O3k4DcgnzeAT38P0BsYUci7hMO+YJ6+oxn/xIlk0Qy0MXfQ5v5VfDPGd38KlGHREyKU3FVfWA4n9pyeATloGb8TGUl/sEmalfkDwK/MLEns5GjLv5OgU2RBf6Jv6rPTtlGN18ibXfxR/SeViCKtrXxZ1xaw8pkoY0/I25zh9wl33C12l8UgNJ8pwKcO1X1H4n5qfwBq6s/FEf409gDf5Lcxd9h/iiDlC7TnR+YwXmoiVeqm/g/0gwvHGVq07rulMPuzYd4zm9M302LGbh+oX4hDS89bbjaf20sCXtnit6CcDfxYSKeCpCVC0zRdd8XoM7JDKEd9Tn77saP9JYZDiNvTfwR5WHGBs5B6S6s9nck4Hnj5SmQAaJZv+uf/z/wCeK4r8nXrV7xAAAAAElFTkSuQmCC" alt="QR to Canyon Junction Bridge"/>
+        <div class="mc-body">
+          <div class="mc-name">Canyon Junction Bridge</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Canyon%20Junction%20Bridge%20Zion%20National%20Park">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB9UlEQVR4nM1YQY7cMAyjB3OnfpD/Pys/oF7Aggq2aNHppdVhDUyQ8UG2aYqUcoxPo18fp4HvN3/OqerTVd2oRmViLT5Mm5Ag2TTBTGgr/hs4BAgfwGgBlYld3Hzq0KxE/584f473PI+PcVx93XdtxzdKhYaPAtRMrMU/wZ2/TTXAe48/GaJJ0QqbZmKRnwIozUokjHB0Mb7x7FswkggWtRkfFgMObc1aJDfxwWSvIQUcKRit4kNDowrOCs8RNu8XkrJxDIUC12p8hTqSKOSNwi5/BOVmNeTMaQahPX0oFe/nDxt506L+INnkKP6Ta8bk8CY+Noaa+JnJq/iD0KM6Y2LIPezFf4UtFxpVFR3NGW5t4o8nszTYK3vf5Q+Ewzb6GuK4rn+J8/rr/o1J2xBfTgoIy/lLPDecdWI0m/UJsl1psng0KDzd9RdO0KhPmJkM2PUXJqccV3HUM4Ct+ovAaEKOMUo3HrkYH9l/WJ9filDuxlfM3Y/HjD4v+zuhbD0EzVlyx7v4aDzlEblHPlf56cfiA1AsIO+b+nPiW1OEpr49YOHSYv1PT4vHaSumBIL26uf39C9sdbtLjYOTCnq3f2mjeADU+EBt4pOhim9dJpp3Gpnl/tFTGU7/OHq3ml+Y/iUp8Dynkt67X/+60tfzG34H+Dx+APZcoVKHZvGbAAAAAElFTkSuQmCC" alt="QR to Zion-Mt Carmel Tunnel"/>
+        <div class="mc-body">
+          <div class="mc-name">Zion-Mt Carmel Tunnel</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Zion%20Mount%20Carmel%20Tunnel%20Utah">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB6ElEQVR4nNVYQW7DMAyjht6pH/T/z8oP6BdwoNLLgGHYBh22FHBSoaBlmqKclvHZdd4+DQN/L15VDZw+VefgnDuwh08b6AYMdjXvwOK6qjELKBzLNYE1/MeMR2BfeF4N92/z/Cr+RF39PLBL3/n9T/J36AGYeyX/PGzhVwjnh9ABeG3hw7koiZYNigloD58AZQkyQSnfN/EVYDK4oiGCy/ighibaynq4yw/DjjiTZCS0h1/uAx4YpZTYXO01/0TE4+yqkroZrZJr+T9QauIYB00UITS0mD+znZQjUZI0sbq/yhiBIkzZmFJbzF9w1JNGGfqnhtfw33DAAi4i0BdYRmvN3+DYgccaUsixoKxpkR9zWEr6L7/DJv9msh/566UibObvsBJOYmvRU75v4jtTxHNin7E47fJPI3mHqfj/GOlmfZl3d8knnWx2e5EfhH+9BHTb9W79OtYQWUZJml68rR8F9h7jSOv9y9PnwfSuVf/BXb/K3qa4pgZ2/RNTtwEPV+v6YcyZY3NRUB52/cGjnDTG9IE0sNX8Meef1Nl9gJspVvfXcbehZdDHizb3l3OiSvpS2iQX9f+4b8S8IzFnE7D62sUnDtTgaWUi773/YvjXMB+iYne7/GNOP9MCUmo5nyzqp/75/wPv34ax1QrCwUMAAAAASUVORK5CYII=" alt="QR to Checkerboard Mesa"/>
+        <div class="mc-body">
+          <div class="mc-name">Checkerboard Mesa</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Checkerboard%20Mesa%20Overlook%20Zion%20National%20Park">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB+UlEQVR4nNVYQY7bQAyjgr1zfuD/P8s/oF7AgvIWaNFcFqsCrQMEiQ7yhCJFOmW8u/r1tgz8e/WqOn0ap2reprDWH6ZNgbRtCX4Ki/1BkukrExZTWOv/+nmbKl24Ud/s877eN4hCw4Z+qf95fbX+ARgHqPD03AWfKWz1LxfA30oN8N6bby7QspQPeoi0yR8w3AmDQGm+L/Y3JHLWhDjj5SI/YUKkojDaggFq8/wYYCCOdoM/FvH/AHiGQQ2e+wbUOlrlp+YTi+2+mg1ijZ/l0tWPAJoqo3Hgtf2PgO/8Ag/uGcEm/oiwEGFlU8+YpVX+M3qlh/tZ0hHZJv+hiMpZ+owWooj1888lBPxY2eb5FeXOaGOTmbNWz+8soPhiFtD4yy7+DP4K/jn5+PsqfxDuxNvDy0Fn9/wavg82s/+fO6zyU2FmhDYhZUS2yk8k84T5jx3kTpvzxUQ2ZhLRbxS2uP8bk3xazbvYMYDiYv5EUmfIMyaWSS/zHwF/bDc+PFawh/8LWW795BToYtzMe/kQ0xdK19n/ccrd/GMn/EzvSG1ei/ypIH+hCbqPY7/Qov/y03KZLadPH9ucbz35JyLu01fY/xee+/rGOeR1S1rM/5jnL2TIibUx46yJTXwcdz/daFxjkN2b+HQeeVvAnezWCYzc61//+f8DPwBLGKDgPEjX8QAAAABJRU5ErkJggg==" alt="QR to Bryce Canyon Visitor Center"/>
+        <div class="mc-body">
+          <div class="mc-name">Bryce Canyon Visitor Center</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Bryce%20Canyon%20National%20Park%20Visitor%20Center%20Utah">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB3ElEQVR4nNVYMY7kMAyjg+upH+T/z/IP6BfoQHmaBRZXLFjspcjMqGBsUiKdWY3vrvN8WwZ+X32tVQUsrAKwzhSC+OzGweHpvVB4pxDD/wMsQnXEOjzgLheS+ADeTdTxt/P+DOf5J/5+cQhxCXjTurfAs+VffFFTiOGvXgC/lA7AncJH+4JIgWJ/CsrhE4I+9wZISgziixQvRV6/TFd0/SIktFoiyWYWX2Sr/UEOXWBn+QHIbqkpydvIrr8lNsd2GpY6q2+bcC+ZZgoimlF80pSYfCvrrcT7n2bIDmH4hpL4Le8BnBm7GkfXD5sCCFleQ5ugqL6yL7jrR14/JqfvgwJrpHX8EvuwgvmFbnr98pgNPZY53J+ADc7e1jYJj1xUX43ve4DvqGX9B58Au10qx03WPzEWqmueuEmW9Le2Izhd3KKTBGF9ZWujlXDaeD9J/+k2OxrbcZda4Kj/6DqDx2AYyvoP3T1XgvH+sdEo/7pHngn3cdB0vtNjK9ncpkWz/tDTnN6A/cESRPsTM7433McrouefZ84NZBULxKkxoNz7EcwI3f4eqzsA2fylj7R+xiTwzHDwfPLM/RC7tmMMqKOdzC9+TGc2cnXO5guGoMl4d+lkQAx//ef/D/wFHXKgQiAugIUAAAAASUVORK5CYII=" alt="QR to Bryce Point (sunset)"/>
+        <div class="mc-body">
+          <div class="mc-name">Bryce Point (sunset)</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Bryce%20Point%20Bryce%20Canyon%20National%20Park">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKQAAACkAQAAAAAxzrjsAAABoUlEQVR4nM1XsW0DQQyjjPTUBt5/LG/Am4AB9YGbBAYSq8hVf1cQNEVRchnfz7n98Aj8j9eq6jrnHHSd6lxXcGnDAO8F03NdwP0AikC7j3BYnOsKLgJdbgLnDwi3F68MZA/VPVwLEO46YITO9X3ccg3d5zkAH+/jwjm0LClmyNGGDo0O5b7Ynips+BeGaJMECYuGNvjiygfDZIS2IsqKvoLSbyK+iC/hMnZI1UBaFLiCKwWNkjX2zS/Y6OPmKT2uWyt9pxU/KLUSI4WZQFuqm2K1qCCI2tMXTz+MzuaSf0WN2xLqifWdumESTBGD4R2Fl/zrMBavuuVrq25IT1w2Rmq3g8s08JBFhE5YruTkwcNA94ESaRPyK3wxc0hj4ijMDf9+ZHMQ7sOzeYyGFvYoxA50frw5k2irj21HAIn53tIBaWHEtlO2TI8l3JxJhexpa/lwm30SCd5uFNAp4IrPnEk5ioTtRNvWPll26QjsU79FuL14dQP3Zlc6eq3fGCnitUnjrf2BAY3RYuFclvIXs+Yk3GdkzgDZ2FN/ePzH/7M+AZguSKk8O8eJAAAAAElFTkSuQmCC" alt="QR to Bryce Canyon City Hotel"/>
+        <div class="mc-body">
+          <div class="mc-name">Bryce Canyon City Hotel</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Bryce%20Canyon%20City%20UT%20hotels">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+  </div>
+
+  <div class="box info"><h4>Fuel strategy</h4>Start full in Vegas. Top off in <b>Hurricane, UT</b> if below &frac34; tank
+  (cheaper than in-park). Refill in Bryce Canyon City tonight so Day 2 starts full.</div>
+  <div class="box"><h4>Weather</h4>Zion: highs ~91&deg;F/lows ~61&deg;F in early Sept, sunny, ~4 rainy days/month
+  (monsoon risk). Bryce sits at ~8,000ft &mdash; noticeably cooler; bring a layer for the evening viewpoints.</div>
+  <div class="decision"><b>Decision point:</b> Behind schedule by 45+ min after Zion? Skip Court of the Patriarchs and
+  go straight to Big Bend + the Tunnel drive &mdash; you'll still make Bryce for sunset.</div>
+  <div class="footer"><span>Project Southwest 2026 - Expedition Roadbook</span><span>Day 1 / Vegas -> Zion -> Bryce</span></div>
+</div><div class="page">
+  <div class="daybanner"><div class="d">Day 2 &middot; Sunday, Sept 13, 2026</div>
+    <h2>Bryce &rarr; Highway 12 &rarr; Capitol Reef &rarr; Goblin Valley &rarr; Moab</h2>
+    <div class="stats">~355 mi &middot; ~6h driving &middot; Ends: Moab (night 1 of 2)</div>
+  </div>
+
+  <div class="decision"><b>Optional sunrise add-on:</b> Bryce's shuttle doesn't run before dawn, so if you want sunrise
+  at Sunrise/Inspiration Point you must self-drive in &mdash; add ~45 min before departing. Skip if you saw a strong
+  sunset the night before; the views overlap heavily.</div>
+
+  <table class="tbl">
+    <tr><th>Time</th><th>Activity</th><th>Notes</th></tr>
+    <tr><td>7:00-7:45am</td><td>Optional: Sunrise/Inspiration Point</td><td>Own car, not the shuttle</td></tr>
+    <tr><td>8:00-9:00am</td><td>Depart Bryce, drive Hwy 12 through Red Canyon</td><td>&mdash;</td></tr>
+    <tr><td>9:00-10:30am</td><td>Drive to Escalante / Boulder</td><td>Fuel here &mdash; see warning below</td></tr>
+    <tr><td>10:30am-12:30pm</td><td>Drive Boulder &rarr; Torrey (Hwy 12, Boulder Mountain)</td><td>One of the most scenic stretches of the whole trip</td></tr>
+    <tr><td>12:30-2:30pm</td><td>Capitol Reef: Scenic Drive, Gifford Homestead</td><td>Lunch/pie stop at Gifford Homestead</td></tr>
+    <tr><td>2:30-3:15pm</td><td>Drive to Hanksville</td><td><b>Fuel up &mdash; last reliable stop before Moab</b></td></tr>
+    <tr><td>3:15-4:15pm</td><td>Goblin Valley State Park</td><td>Short walk among the hoodoos, no formal trail needed</td></tr>
+    <tr><td>4:15-6:30pm</td><td>Drive to Moab (via Hwy 24/70/191)</td><td>&mdash;</td></tr>
+    <tr><td>6:45pm</td><td>Check in, Moab</td><td>&mdash;</td></tr>
+  </table>
+
+  <div class="box urgent">
+    <h4>Fuel warning &mdash; the most important logistics note on this trip</h4>
+    There is a documented <b>40-mile stretch of Highway 12 between Torrey and Escalante with zero services</b>. Do not
+    pass a station below half a tank in that section. Fuel up at Escalante, Boulder, or Torrey before committing to any
+    long leg. Then, east of Capitol Reef, <b>Hollow Mountain in Hanksville</b> (gas pumps built into the rock, a
+    genuine local landmark) is your last realistic fuel stop before the ~140 miles to Moab &mdash; there is nothing
+    substantial between Hanksville and Moab on this route. Top off here even if you think you have enough.
+  </div>
+
+  <div class="mapgrid">
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB6ElEQVR4nNVYS4ojUQyTm+z1bpD7H6tuIJ9Ag1y1aUhDw3gxE/IpTFD5ybLspIxPj/76GAb+vXhVndPdVdXA6Qks4tNG8w2TgX+fBDbPVQc6OiWgQCiBZd7eV8F9QWicv8D5KX5RPsD7tPo33/99/AUYB6etQu6BO7CFXy6A30IN8NrCh/OgBdCin4D28AlBhgBFmCQlLuIjwFBISv45CDfxZYOapEWSN12L/EhK+pwGdj53+acf/klIsoRNfFFyymzeNaBW8weG+dTgBkfqsZg/KIiwFWSGpc38bTLq5BxBcedVfjwTIPlHS3ZKvKtPMk3sUJNCxCM2+Vc0lEtpDpBmWMN/gc2iDtIBfcU9D/f8HzFLO7krbzlOyrzIvzXWjBATjyBX+YejnPGJyB8xumV9ckrqGER4slf7l1FQeiwOFJfb1A8ys+BI87botPJu/nLAn0aeSbPrn4peFBnNdabNan2VZ2DnFs+M2fQfxPcjHYaiCa7W15rhPsqcEbO8PzAFyOves0ai2/sbZsGa8WWu6hPJd7o4Up1SLPL/NdMLfXxdWXTvLW5vf8bdt87sQojKCrqY/2veT/sgQ6aLRq3/fmmWrj6z5J7W4u8LhBLGmmf5mXbY9Qc8+on0YxWxiT38+s//H/gDoJKyfdoZT3YAAAAASUVORK5CYII=" alt="QR to Red Canyon"/>
+        <div class="mc-body">
+          <div class="mc-name">Red Canyon</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Red%20Canyon%20Dixie%20National%20Forest%20Utah">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB3UlEQVR4nNVYsZHkMAyDbpyDHbj/stwBWAFuQG9y85c9g395Zm0rgLQgCFI+xm+jv36dBv69+XNO4eR2+qDmqRbxaaPVgkEcuTKxhn8Bh7jRwtERql2H27w1XDbEAusvcP4c13t7Gl1sGcezwOL+LZDUPfwH3trDPz4Af0w1wGcLH86ACVs2KGZCe/gEGHFKJijlfRNfAY/kATEaYpZZ5EekwXBka35X+VGIV8QDm+E/a27uH4mAwgyUS1iNrzzMOFuXGbGu8u+hZrJg2NG6fjT8J7gTgmX+KWJQOZHY5t/ZvDEKMiFiV//UC5rxUhS+dv3HTBnjaGjYWsRHMLMA9XG3Xf41Chpv0GtAu/rXVJfoMvRHr3nY1Y9Ix5rHerSp/wuNSvbWw7QSDbbOZv3SkJP0jZVSSghW9Y83yszfmAxb9Qdk68P8mwOpY6v4fs1BEWrqQKK9W98d7aTsJgxxn1V8RvpTgMdLtdo/XIDqAVDQcWmaw2e1P2xUbL9hdOWF917/j499OrY/BjTXqj4xlT3pNYeMMaLd88v9NFGomv5kk3+M8yPJO2kw7eii/1/vrThHF7ueUiKxjE+hb7BDUCUFFvnxtHBpzKf12a7vwJTeKevAq6A9/POffx/4BjUBqCLifzq6AAAAAElFTkSuQmCC" alt="QR to Escalante Fuel Stop"/>
+        <div class="mc-body">
+          <div class="mc-name">Escalante Fuel Stop</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Sinclair%20Gas%20Station%20Escalante%20UT">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB60lEQVR4nNVYQY4cQQgz0d7ND+b/z5ofmBc4Mr2XlTZSonBIWpqpadSiKGMMPWV8d82Pb83Av2evqkaha2bQ1b2GK/8wbUqQLEu5i+HwXNV4Ad2FJtFruMatIRvvwaj/xs+v7MZr6tVol37n+T+xW5jC0CCm3DGc+S8XwC+mAfi+408umqSTAoZB9hl/YAJ0IJEJSnt/6F/aT9IqOit5x38EDGDx2WN4Ebv0Dxkp3PwmU8m6jB8iIfBzjUjgLv5y6IgKRdXCNNTEIT9BQAKd6LFnOIz/A9SgkTaj3mJ75eYyfiH4O5Wgz1xf5hcWRHGJyd3wkj/UkjJVRcpOGV/XLxTPzF6h6WH/ggP+U8AiA9Ip/xHIpUcbtor3CJf4cyMPLKtEe53qG8RojhP95vfWP8OXUOjR/3SZW/103HMHoB2FwtlL/RST22y07Swd8tK/vekNOokfy9FLfMgtMVnbf9PEDvWztvPCw95BZYrqQ/3nxgtQYZL2feB0PuGzQUDazU75U+5xEW8A7Hw3OJ7j+Y1L0RW4zCm3+omVhzB1K3mF6Pb9hRHlpX6iz4xyOX9y558IhBn+XPavj2dpYl4Y4/UOge74//EsfLMBzigEsg75w228WQJUVI6n+COAhzP7KhAlupz/6z//f+Anp42yAc7nsGgAAAAASUVORK5CYII=" alt="QR to Boulder UT Fuel Stop"/>
+        <div class="mc-body">
+          <div class="mc-name">Boulder UT Fuel Stop</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Hills%20and%20Hollow%20Mini%20Mart%20Boulder%20UT">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKQAAACkAQAAAAAxzrjsAAABpklEQVR4nM1XsY0jQQyjjMupDtx/WdMBVQEfnA0u+MMHbwU3wQKrgJYpkqMt4+8zrx+KwO+oVlX3NKqrOo/qFVw6VJzWoY6f189xv4AiVFQLQKuLS7gI9MGUe/4D4fWPqgYtAUTv4VqAOMEc6r5+jluutPl9BuD5HBfOCbRAMXKwtYFLCAGmJMrMcwcXQoZ2eYasnX4BBVomFRa0xIPEmz0m+fzKUr8yfeX1UELs8GtCuq2ajOSW5ub8/zu1R2bEBg8vzJwDq+IJowfayEmYinThSywi3yVf0PFD6JVAemluoGHHdIn0hPDS3OCY4urMchyy4wuEVPhRw+17iQeFi5guzkvzC7hfiK5yA5VR6OT7Rq7Djxmig+s8h5qtPJN4mbhC45YeoJsSiBgeeyzlJMg0HY/oSmMjH944wtw2G6fT/crcnIzMXZE94ib8Er+OG+KOy0T0saQHRAxJND9hvIH7ehbI0dtwd+VGXvMFk7s3cR6SF/otd5x7OCzA807xbO2pA7zHlcuI46XvC0cGczdK0JNVdU0PpPR4OUpe4feH4i/+zvoD8g1GkqRIJuEAAAAASUVORK5CYII=" alt="QR to Torrey Fuel Stop"/>
+        <div class="mc-body">
+          <div class="mc-name">Torrey Fuel Stop</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Torrey%20UT%20gas%20station">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB70lEQVR4nNVYy41bQQyjFr5THbz+y3odUBUw4Dwnl/gWLbAZGMauDvpwKI7kMj6d+fpoBn6evap6prqrBl11DGv+YdoUDduW4MewWFc1rhmhB1d7OoZt3Hj16MKN4j/5+eu8zvcY3eDAGHUsi/lbwIxsXKhiH8OW/3IBb0zeZwDee/zJAS3ng1ApRNrDp6vaMyiwizcQ+i/y35BIB6S0gShyj/8wLQoGSfv5Q3v4wCHQyT218N3Kq/7JOIdISbLEVf9Saggwp5KE2sQfBxmaxAONwtZF/hBxGfKfFiCxqJ942ENTpnMJCl1X+Wn7dC2Svb4Df4GHRcw/KWUTHz/SwzQXc8sBa5P/Yno3UVJGgFrlv3OjoRFyAcFKm/lb8RtYghDeUC3mTz0dlipOuM38XxBwaboSpDig0Nydf8QI6CHSKWYVf77lzTxazaMSq/0LpYXzhJ3+XdYf8A9Jw/+I/64+IMBHlM8DrKjPrr4xaR+3D1U39f8FNMQKgwC1oMa9OZ9QkU6lh4NQ0t99v/yMbYIyCSXKsn4iyJ+9QnnOTgfszYfM4DyZa2cYeMRZnc+rM0EPSEzPNTX7+8sIhW7yuqNDe/vd12/3JMCZGwmj5f3Radw8MRmno0eL9ztZecP72xhMFhpu7kf4dP6b3wd+AWQjoNgLp3mHAAAAAElFTkSuQmCC" alt="QR to Capitol Reef Visitor Center"/>
+        <div class="mc-body">
+          <div class="mc-name">Capitol Reef Visitor Center</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Capitol%20Reef%20National%20Park%20Visitor%20Center%20Utah">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB7klEQVR4nNVYQZIbQQgTW76LH/j/z5ofqF+glOjkkIpvy2HTZc94ONCMEGpwGZ/W+fpoBn6evaoaB9V1KpH3GPb808YhjHwP3mNY8/8CimiqjHIfqmPYxu0pdrkfnO/5+We97q35AP0EIXUMi/FbgAQSb1Sxx7Dlv1wA/zIdgM+WfziLBmjZoBiD9vwTcSpDJijledW/bSV+QDQEZZvN+MngMjvNNfc9/+LgH5xsBn9oL/5yC0UBJfZzje01/YQJycxLRHk4ZN3EHwo8srNNoNEuf2wo/JzcBv/ZZBEfhT8eAsHKwir/GdqE/XkPpr5W4/ctAMGIPsyrbMYPZQ8pDxyNoFf5Q9/r0CdE8ir+5ihnJCjOIz+L+H8BOo1udLJQ5Unv2vmC33XFnFpJrhUFXdU3RvV5mSQlD6v4Kwl1/GqIlJ0248fwEjJCpHhf9Y/o59Bo9FMgVuuLup94jXoqQrcZv2/VRqWZ2s3PVX1TJO32t2Lysds/IDkOOVMAzFG5GP8r7GkgrT958LDmebl/4/QmA/5V6E1+IpjMFtGJqeRFfaONd6JXMJr+7Wziw4SemgotU2pT1LvzxTEyWDzMpKdMGrvx44+OZtAYzVvtnzlNdMo3R3ykbjG/pwopgD4ZT0+5+N6cj/Bp/Tf/D/wC4a+gnEAb5WIAAAAASUVORK5CYII=" alt="QR to Gifford Homestead"/>
+        <div class="mc-body">
+          <div class="mc-name">Gifford Homestead</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Gifford%20Homestead%20Capitol%20Reef%20National%20Park">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB3ElEQVR4nNVYy41bQQyjFnunOnD/Zb0OOBUwoMZ7CLK3VYDkATaeddCHoqgZl/Hdcz6+NQP/nr2qGt04p6ob1WPY8g/TpmnAoKG8m1qsqxp9jtASSKWEddz4ogWcp37m54/nc74PjAIf0Ecdy2L+FoA+NF6oYo9hy3+5AP5mOgCfPf7kgSALNijGsMifrmqBKLiLDxD6L/LfSVgjE8oABK49/iPN5LhOIMEAtYcPDNIkU4FNCpI255dCHeF1xD7Pk2Jem/grn8jOUOdSdRN/jOuQMvib6fAm/pzEE0W2mAiL+on3/rJTApN9wNrMHxlbhvVgXkPWTf9S/PJry8jRik38Id4ASg0zD6v4aJbkuI/OTRGL+gMNLX07G3qu4q/B/y76UH8avpm/p8dDfufnNv5KV20FJGodf0wNl5Vpsv8C//HG6Y5bGrGYvyI8AX3GbJqwnD9H2BSZvn1e1Te/1TP5jzpv88ezgdPg+ZkAm/4dDQpAaW7cb+L/AbT6nMYD9JPzD7h7/nEkIQeH2TIh0vb+YiLI0aKsmqC1e38hNGtraJSOr+o/OWcqRyDuQXHbP2fCIg0JFS4t319cajdzDUMTOsv3RwX2AHW3wbI+M8eToIPs4tX5rf/8/4FfTkqt9ydzEEEAAAAASUVORK5CYII=" alt="QR to Hollow Mountain Gas (Hanksville)"/>
+        <div class="mc-body">
+          <div class="mc-name">Hollow Mountain Gas (Hanksville)</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Hollow%20Mountain%20Gas%20Station%20Hanksville%20UT">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB7ElEQVR4nNVYSW7DQAzjFLlTP8j/n+UfUC9QQbmHHoKiLXhoJ4CRDAJ5THERfAavVr+93Ab+3v45p9BdqEahcW+k6mM4Q4ijmRG9Zqjgc50CnhdwuiDp3kjVf+yV4JkpECjVL8/5xf6lxjnoBq7v/P9H5x+Uj00conpqN1L1zxzD83k1wCvHHy9Aokycvc4oy09yKA1BCRSS9bXc5wwGhDR+kmB9rL5EWFjyTbL4QOOa1oC/yPAk649vIR9+RP/khPGR0bEFGSBSYLL+GBIJrsztMML8kRu8bTb/tQgF8YHpf5/fG0YriQ8XI8pByTstg/4Pawva8nOL10zN+sNYWJtg3ASL8nOWkLADbeUVcbK/XA/VaHVmhIL8efhy5rDd5y5MA8rlF8xP0SS1R1jBdqQk/iLWnzdh+BEGOXyaF4hro12N1nFCBvkP+495Y6x8fEbxgelihCwEyy3qPw/LtRpPtdCgZ1BPWMnzS3acRWYzMttfgMWjbaye3fc0FPQfWbZGnh5QdhiKzj+w99j8N76Y9k+vtX9tEFthWX/Dmv4mwdrdxlluPuc9fo6K5ZjfT7K/WMMZV/XssH6X9Wf0RQ/+YNMqgzpbHzz2CXSpa9uRnc/nng/NHY9B0fkES3iHlqWwA3SQP+efvx94Bwy/o4S9TuKPAAAAAElFTkSuQmCC" alt="QR to Goblin Valley State Park"/>
+        <div class="mc-body">
+          <div class="mc-name">Goblin Valley State Park</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Goblin%20Valley%20State%20Park%20Utah">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKQAAACkAQAAAAAxzrjsAAABo0lEQVR4nM2XQW4jQQwDKcN36gfz/2fND9gv4IKyA+wiySFYHdKHsdUHjswuqeUyPq/z+GIT+B27VdWoPn2qDnrCDV3aaJ3GRXVPuPMrqvOFwt0+r3DNncun0Kr3KW7p3ijhoD/gWNG1wONLZmxIuKBbLoB/bRyA9//rwlmwDJgWE2pDlzZJgJZgMY8NXUCm5CE3sku6ZMQlSBGelFf81eQcb8VxekP3iT5uo89U3WFrhV/YwWCObNiNGzs+QKAscjiLJSu6Cg+EhwQEth1/QZQaRz32/ljh8U2+CFkUQ4YdR3b8VfBSfHiXyApnmH5AMuVGM4WxowtO8b5OTnnFkg9mEBgaxoil/iAxKQ9kqY0dfp/AdaPbqPbU8E8VHt/sXjdbPtBd6BzbFr+ehh4WIMfgrfuCRDx+AbHWf0kptUGltS3my2nr036yQa7Vm3MRhbEkmw6xNU+qjNPTfRvcmyfpvpgJpZCsN+dJodGFU4m35r6DO2c3l929Mv8+58lyq+F8ZELbmidB3A21C13cuocw1ZA2/O7AC5x9TOj/rF/8P+sPZfBIvZT0v/cAAAAASUVORK5CYII=" alt="QR to Moab Hotel (Night 1)"/>
+        <div class="mc-body">
+          <div class="mc-name">Moab Hotel (Night 1)</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Moab%20UT%20hotels">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+  </div>
+
+  <div class="box"><h4>Weather</h4>Capitol Reef/Hanksville: hot, dry, exposed &mdash; highs can still reach the 90s&deg;F.
+  Moab: highs ~88&deg;F, lows ~56-61&deg;F, low humidity, dry.</div>
+  <div class="box"><h4>Wildlife</h4>Watch for free-range cattle and deer on Hwy 12 at dawn/dusk &mdash; this is open range
+  in several stretches. Rattlesnakes are active in Capitol Reef and Goblin Valley through September; stay on marked paths.</div>
+  <div class="decision"><b>Decision point:</b> Running more than 1 hour behind by Capitol Reef? Drop Goblin Valley
+  (it's a detour off the direct Hanksville&rarr;Moab route) rather than rushing Capitol Reef or driving the Hanksville
+  gap after dark.</div>
+  <div class="footer"><span>Project Southwest 2026 - Expedition Roadbook</span><span>Day 2 / Bryce -> Capitol Reef -> Moab</span></div>
+</div><div class="page">
+  <div class="daybanner"><div class="d">Day 3 &middot; Monday, Sept 14, 2026</div>
+    <h2>Arches (AM) &amp; Canyonlands / Dead Horse Point (PM)</h2>
+    <div class="stats">~120 mi &middot; ~2h driving &middot; Relaxed day &middot; Ends: Moab (night 2)</div>
+  </div>
+
+  <div class="box urgent">
+    <h4>Good news: no timed-entry reservation needed at Arches in 2026</h4>
+    The park dropped its timed-entry system for 2026. That said, the Devils Garden, Windows, and Delicate Arch (Wolfe
+    Ranch) parking lots still fill by mid-morning, and rangers close the road for 3-5 hours at a time once they do.
+    Arrive by 7:30-8:00am to guarantee parking at your priority stops.
+  </div>
+
+  <table class="tbl">
+    <tr><th>Time</th><th>Activity</th><th>Notes</th></tr>
+    <tr><td>7:00-7:30am</td><td>Arches Visitor Center, entrance</td><td>&mdash;</td></tr>
+    <tr><td>7:30-8:15am</td><td>Balanced Rock, Park Avenue viewpoint</td><td>Roadside, no walking required</td></tr>
+    <tr><td>8:15-9:30am</td><td>The Windows &amp; Double Arch</td><td>Short, flat walks under 15 min each</td></tr>
+    <tr><td>9:30-11:30am</td><td><b>Delicate Arch trail (Wolfe Ranch)</b></td><td>See callout below &mdash; the one
+      mandatory hike on this trip</td></tr>
+    <tr><td>11:30am-12:15pm</td><td>Drive back to Moab, lunch</td><td>&mdash;</td></tr>
+    <tr><td>12:15-1:00pm</td><td>Drive to Canyonlands (Island in the Sky)</td><td>&mdash;</td></tr>
+    <tr><td>1:00-2:15pm</td><td>Mesa Arch + Grand View Point</td><td>Mesa Arch is a flat 0.7 mi loop</td></tr>
+    <tr><td>2:15-3:15pm</td><td>Dead Horse Point State Park</td><td>Short paved overlook walk &mdash; the "Thelma &amp; Louise" view</td></tr>
+    <tr><td>3:15-4:00pm</td><td>Return to Moab, free evening</td><td>&mdash;</td></tr>
+  </table>
+
+  <div class="box">
+    <h4>The one mandatory hike: Delicate Arch</h4>
+    You explicitly flagged this as an exception to "minimal walking" &mdash; and it has to be, since there is no
+    roadside or short-walk view of the actual arch. It's <b>3 miles round trip, 2-3 hours, ~480 ft elevation gain,
+    fully exposed to sun</b> with no shade anywhere on the trail. Bring at least 2 quarts of water per person and go
+    in the morning before midday heat builds. If mobility or time is a hard constraint, the Delicate Arch
+    <i>Viewpoint</i> (a short walk from a different, closer parking area) gives a distant view with essentially no hike
+    &mdash; a real fallback if needed, but the up-close version is what people mean when they say "you have to see it."
+  </div>
+
+  <div class="mapgrid">
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB6ElEQVR4nNVYQY7cMAyjB3unfpD/P8s/oF/AgvJsgWIXPbQ6tAEGSHQgHJKilFnGd9d5fVsG/r36WqsKC3Xq5KZSGMSnDZTX5i7gUF2Ywv8AFqFa4BI2HlUKk/gA6vAUAC6cP8N5/bYu7PjIS/ornK/XC7AAPjk++KBuYQp/eQH8pXQA7il8OBclA7HOu6A5fEKwJEExJkmJg/gOPCQCOX/E4CS+CNLKT2TfYpQf0+xDk3kkqEl8xf/NTEuh0D/KPyOwFXUNy5Zn9VUYYYwZlzocjZ5fjvWp6GyQGD0/A+krbsii805z+EhjxZZmvB+dZ/F5DRpp7+kx6k8nHVpTf9KP0f5VqL/QplrmUX0VPjrbEkDdXaP4bP//pCnoo/nAtGwC4rJ/nyf5MZiEbvOHqNn8RJPvDMm26e3lufnuVbUqrme1tsAe3Q8ta5/Cc7KoZBuCBvcr48F+AC3xNHhWlcn9Aa1xuuA93kf9ybgy6Z907l6OnSbzn9lOAn0DjlkoJvMHPXQvObc4Or+c6HGHdAZMx/VkfyHBmQjqFM0ONKyvO5jTYGnkBNFk/2IVNk5VuM9H2MKa6y/EMuzdpO3z9uvk+e91nnwhEaXjwfxB868ejvdFupuH/YNstZmP2dYzA8bw13/+/8APSTKgHUJW6GwAAAAASUVORK5CYII=" alt="QR to Arches Visitor Center"/>
+        <div class="mc-body">
+          <div class="mc-name">Arches Visitor Center</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Arches%20National%20Park%20Visitor%20Center%20Utah">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB40lEQVR4nNVYy63cMBCjFu9OdeD+y3IHVAUMOHaQQ94tDJAI8Gd1GI9IDjXaZXw3zufbaeDfm19r7bztc9Y+WM9ELz5tYK1zeAmA90y04n8BizgwhPvCdeC9WI0PgDzAwYGus/8CL0fcIGSIfxLnm2HaJETDpN4JteIvL+DN+R0H4N3LfwZAUYEoerJr+cOUmMC0lM9A3fgi/eQNywwX6OEPO7CYWYcVDVlo5o9EFE3rkRBdzV8EExlJ+6kBVfm1cj0rCURVfFb8fwnbBzGJawqgqn9FkwhCAScvxfpFlMPhNYEVbXb172gHiR+hwllIVT8KBa+9Ge/HqvWlJJ0nsoNJZf8hg0rIjUEHrl7+HwD3zbUFrliPcc5d3V/A+H9WEKMWxbb/aDQ0Lv3i1OSXkXxIHg+KUZT5RWw/rvPc+/6GVMHQEDJi0U18nG/8/JW9puk/H2xg3+MMEs9U2Gnq04QUhqd9CFzd/ZfZeh8HjQ0N3138GcHnGoazkq4+zfDL2Yk9Iqr6v6fEwu74XDqJJj54esPpEYNOQOrl/5nzy865CFQ6xFFo2T8V6PmLiR4+X3O/Do2d5uQGmCNMO3+P96fXTQV0+xOnAFJXjz2rq3/keKeUAeLP2ctU7g/x2/hv/h/4AVA5rQ3nSEy4AAAAAElFTkSuQmCC" alt="QR to Balanced Rock"/>
+        <div class="mc-body">
+          <div class="mc-name">Balanced Rock</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Balanced%20Rock%20Arches%20National%20Park">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB7ElEQVR4nNVYMY7kMAyjFtfTP8j/n+Uf0C/ggfIMsMXgioWKPQ8QJypkhaIoZcr4tM7XRzPw++xVtVYdrFr3JoZB/7Rx/JzjDYBPGybfqxZ8tLjAs7FXDGP+//R1nfvkAn8c5z/86yyxoBJeJw3iYwGPV574YF3DlP9y4Y3Jax2Ae8o/nEXBIkW/DJrzTwi2JCrEJJnbwfhFOeEDiV/3iEH/NJgjEjdJy5zER6QZnMje2jSJP5UKsG4qZGkw/vLBs/EgwJcrtbDBMX2Gk1KDYFJMiHkaza++8Se5DkaT+OO9WWGrw9lB/gjSTW/2vM2of1PtUyG+GPgx6h9Wy05XV8ROs/mVU7TJcSAKgQb14QvFkB5YKJyw6HDP6T+CC1o6uxAaoVF+gi34XWFN/pbrQf47EtTqnxcJk0b5w6Z/j4kRz8Azq/8WL/Ej1AxQHvWPC3nQ707cRTyYX7Tf5CDSH6EezG8ZC1o4cPk8h8DGqP5TIWZfbhpa9Cb1jWko4b5TZRmDJvGXeiL0Ow3Jxyw/nYGkZTrNMiSd5g9Tu9GIqE83sll9AG+fD0b9G9UHZrztuFv9c9ig/mctgxvyo7UzQsx936HjR8+4rf5pZbPzoTMz9Fdjmnv3mdH+grSWS/wW/xTypP7gw/pv/h/4C/nun+VeQov/AAAAAElFTkSuQmCC" alt="QR to The Windows / Double Arch"/>
+        <div class="mc-body">
+          <div class="mc-name">The Windows / Double Arch</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=The%20Windows%20Section%20Arches%20National%20Park">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB6klEQVR4nNWYSY5cMQxDqULvqRv8+x+rbkCfgAHlANkUsgjUQMc1AV5I/tTT4Crj0zqvj9vAz9uvqkaj+9QB6tyNLfvlFlo4eAChiPz0e8v+F2KzDxEfHdvjZNE+gKNmQ/1G+Tviwij07jcel7btWzjCIfHglDsbi/EtIEH9sw7AtfjCWRBlwQbFbGhPn65qN56Cu/gGgv+aPjChnDlhFQ0BJNfOD8MkaNjjJVot6oM5P2AxsSDjYde+GSItmZLkyLWpD4chkoDslJ9d/ZGApv7k3OJVa5F/JLKTZOZ1tas/4wEccZjz7+ovhh3l6PGg62RRHxpSDNuDz/C02B/RQr779EDU8F5/xAXSk7SpDuF/lR8mwLr4TwHirv7M+RUHTJGzU6JX80thJpVnSM35V/OLaV8OnMyDpFas8o8gGY0cFykPu/obo78crSbcXs9f8XaZeZAwutm/TCQDNCLFHXb7o+YRAlDYiVq7/Huael7zHtEW5zeNRueSo/jy6nziqczQJSmfVf6zUv+DZ5oZ81ruv7p9jNO8kgCr+eUpnjd7Z9Ra5P9r7i9Id38OXGLVv9h5/X3/QDX59VQY2uxfDPOZzWc4zJi+OZ+8bgVFLne5QxJtnk3+Mbn7e3CYZEsx2rsf4dP6b/4f+AV4NJsdZSvzAwAAAABJRU5ErkJggg==" alt="QR to Wolfe Ranch / Delicate Arch Trailhead"/>
+        <div class="mc-body">
+          <div class="mc-name">Wolfe Ranch / Delicate Arch Trailhead</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Wolfe%20Ranch%20Trailhead%20Arches%20National%20Park">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB60lEQVR4nNVYMY7cQAyjguupH/j/z/IPqBcwoDZNgEOKQEXiLdZQIc1QJEfjMr575se3YeDfi1dVT2FqqgqFTuAwP21QgCirBCVwlv8LKKL4tgqmHiiBy/wAqDLU/T7j/qs8P/4YH6CnOZBL1/ktoDWPQVS5N3CVv1wAfwsNwPcqP5yHlmksk5iA7vDpqn4HM3AXXyD0P8MHJiEQYiRgKHDxbP2wvOkt0hYMXeIDU1JUS8Emlf3c5S8PHqjcI/b7CT445I9sMejHhNINgJf4I40NN0mHnUqZS/wZ8lPpA7dIrPQQHyw7La28DOl2/dKqd4F3CmQvd/p9wWKjRBiDZwzoUr8IRnGdAGSlzq1+CecXiIiU0S1/FMqE/mmx8nbKfzGiMkPU7Gf3cOj/DDXX//cICD1v9etVAAJTRLYVL/uLdaDta9Swo9Bhfi3yYY8/dnHr/15IPmNc1p8z7HL9BJA9xHVicmHQLT8lLv1j/Os/p/xhzvOlT2D61LnD/wtQewg9ezhm3Eqfb9fvHJBRbuBB6HQ8vzEIxX8Y9G/1i8U8K//Mh8f+wz3ZUye83PdDf/7a+8t0LhjAi1EV2sf3F6iNxhA9uQ30e3w/mvn8dbKTmlv8lbGH2NbuhHvMH/7yzkwOPuV//effB34CKv+lybw4Gm4AAAAASUVORK5CYII=" alt="QR to Mesa Arch Trailhead"/>
+        <div class="mc-body">
+          <div class="mc-name">Mesa Arch Trailhead</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Mesa%20Arch%20Trailhead%20Canyonlands%20National%20Park">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMQAAADEAQAAAADo3bPGAAACOElEQVR4nN1YQY7jMAyjjb1TP+j/n9Uf0C/QgHLmMMDOXFYCFuMWaeMAISRRpJKV+Ps6+5sLwP99Za0VQMQ6Bzg+idrarThIZlIQEvKpqLu1W3H+AIt4ATyAAqt2F4cymvEGXpEUE/Gvd/vhCkEdrBOIC4P2vCUCoROg4g0eIry1W3FWLgfzdR2A726+eZlmAE28pGpL7bwGmAkD+R/8AftxkHLzFAoEMplmxW7GIUim3J1K3q5NDeTNiXIIYhaSEziQtyScLpl1UqVxQHdQt4VLpIKBzAn24zgOJw9kcS5drxG+oYTa0biTHBgG+JYiIckxpLxKTdVeH8hQeetTjKjjHtADPEUymqQZPVCqsuew3LWm+gDfVILjdF1VvaSbiKf65+pa1oRgkqvbf84LgG0uAycPEIT/7FYcuBgmsrvUqq3PqHYzDu7x8YaSnpH6MJ+YDFTUg1Vb7Tiyq7GkujyolHTCt+Vx9Ip2mcOl+W7GyRpDfKiJ1xvmhPr7BzLNrubYf4w24XPgrc3VHLFO1T2PhpXnMCAEtIiTy9qz+3lN27U9p/rH8QzwLe035XJOm+c3t9AE33gDKsGxApkKE37Kh2wX1uzr58HGS4jjr32IJ2ywS/08qEatpilGsPxnYn7DLY+jsfjU74AvsIjgkar85z6iTuCgRvcH5fGfEb2mhyorHCg5Zaa4uueDOFdqXKcA3gjKY8OeeB9CPzraHtyztL1qgm8s2a5Hunp0NC12K876Ze/FPgABz/f1KVYAAAAAAABJRU5ErkJggg==" alt="QR to Grand View Point"/>
+        <div class="mc-body">
+          <div class="mc-name">Grand View Point</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Grand%20View%20Point%20Overlook%20Canyonlands%20National%20Park">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB7UlEQVR4nNVYMW4cQQzjGOmpH+z/n3U/4LyAAXU24MJIEbBIFnc+QIVGQ5GU1sf46bkfP4aBfy9+zhnMubj54s4GevnpQGQeEoNDbaB4rzO4dyDcB6O7gVr+X/uXxIE08Fz+bZ1/iF8IIOSrd/pafpg2CdEwqc+AWvmPTyr//lyAr179+wAIMoTCJ7tWP0wt5qaVJgjq5odyQICHZZIUWc0PpMWhTw6yhV79H3DOuGkqMOJzh2zyExJIBf2tP1do4kOnoQElAEl0PlV+IuUz7QVo5jrF/Ep2QEHKwSeRIj6MsEQQ8QgtXEX+4BX+IDTV8DwztzhfsKpFVGAz37fEmv7vy6uMAOGOj8DefEcgpxj2O/6287HMH68ADEYLgqr8sbSk5GohF4jOiv3lu/5PawARvRXrJxhbkJdF66Zdf5ByB0VqQd/q4qMlfNLHo5lDuvPFOWEFHOgzMav4IEcsKcOdT7du8gdm1oboVjvmq/7wwPN6hIGz4gIYN/3NASaTJdvD1xZR3X+c5i7ygWdJVMRH8X3wYIDX4FKnuz8g4/eL/RFZoOruz1iKRrhZpNnNj6h3p1YmwHuFKO7nkzeWyzQBGcZ48tOun3nBWGVlWe/ub85Mzwb3tueooelv2PVzR0usM68avfznP///wG8A3rYoFthn+QAAAABJRU5ErkJggg==" alt="QR to Dead Horse Point State Park"/>
+        <div class="mc-body">
+          <div class="mc-name">Dead Horse Point State Park</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Dead%20Horse%20Point%20State%20Park%20Utah">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMQAAADEAQAAAADo3bPGAAACR0lEQVR4nNVY0a3kOAyjjf2nO0j/ZaUDqgIuqOz9HN79ycBtBuMYDhCOLIqUZxk/X7X/4wHw/36y1jqrqoCDWnWAkyXM4sC0KUMyRdmZZGmP4mxgHaDIB3jegwTUS3sU51ePD97lAh4euZEuZa7gxSq8X4bmcdDJyNdgOK6ej+dneQH812IBfKf3zbYq734hvO+bGG1d2DcCgnKjLFBZ1TgOLUoQxVwQkLU9jCMGDM6MzE29vEdxNp6XKR1wPQUth9b2PK/lEC6Z95cshQbz+xaA1A5tG+IfKM3Hox7c2YmS+goOSEWoGSn4bld4jfA5rOMXFpT4btQPDCQk/jM0u/cwDqAoaMiWEoVbH6ZxfoE4rvLK5xFwVI6S7vH8oMfWN0Tfsjyfn4YIDWJBIdtnRZret0WcbB0XD4zK1uG94NvV6T8VGqzys7qCMJ4fdTpiDWAENCDj9bNceITuPYooL/hEtuuGviEFmlDIhOYbdcq8ORCKejK85h1fUJqDjFJQrESkcRy2rkV9QjRmGuXewzhKelKtX7eYPv5OPJa6YNpYE94NHUV6gWSm9yt22t3vBZ9Tfn3rZ6zoaxjjdHsYx90YfF4dN+oT1wUctSV0K5XYUk6t4HsYh19rELNOLO2wd/jmaGkrz3dQDeIF/4nmHD594E5o8SPdOc9FdiJrnzx0XLqgo2Qf6Ls/+M52N3iAlurOSlKUWObj2d+NC1qK4uBFnZxT9o38KKrQgh2payfawzjo2sypJJsWGvRc0/0Bfr7+0v/FfgNt3vkEXLvjOwAAAABJRU5ErkJggg==" alt="QR to Moab Regional Hospital"/>
+        <div class="mc-body">
+          <div class="mc-name">Moab Regional Hospital</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Moab%20Regional%20Hospital%20450%20Williams%20Way%20Moab%20UT">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKQAAACkAQAAAAAxzrjsAAABo0lEQVR4nM2XQW4jQQwDKcN36gfz/2fND9gv4IKyA+wiySFYHdKHsdUHjswuqeUyPq/z+GIT+B27VdWoPn2qDnrCDV3aaJ3GRXVPuPMrqvOFwt0+r3DNncun0Kr3KW7p3ijhoD/gWNG1wONLZmxIuKBbLoB/bRyA9//rwlmwDJgWE2pDlzZJgJZgMY8NXUCm5CE3sku6ZMQlSBGelFf81eQcb8VxekP3iT5uo89U3WFrhV/YwWCObNiNGzs+QKAscjiLJSu6Cg+EhwQEth1/QZQaRz32/ljh8U2+CFkUQ4YdR3b8VfBSfHiXyApnmH5AMuVGM4WxowtO8b5OTnnFkg9mEBgaxoil/iAxKQ9kqY0dfp/AdaPbqPbU8E8VHt/sXjdbPtBd6BzbFr+ehh4WIMfgrfuCRDx+AbHWf0kptUGltS3my2nr036yQa7Vm3MRhbEkmw6xNU+qjNPTfRvcmyfpvpgJpZCsN+dJodGFU4m35r6DO2c3l929Mv8+58lyq+F8ZELbmidB3A21C13cuocw1ZA2/O7AC5x9TOj/rF/8P+sPZfBIvZT0v/cAAAAASUVORK5CYII=" alt="QR to Moab Hotel (Night 2)"/>
+        <div class="mc-body">
+          <div class="mc-name">Moab Hotel (Night 2)</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Moab%20UT%20hotels">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+  </div>
+
+  <div class="box"><h4>Photography</h4>Mesa Arch is famous specifically for <b>sunrise</b> &mdash; the underside of the
+  arch glows orange as the sun clears the horizon (if you want this shot, it means an early exception to your Bryce
+  sunrise skip). Delicate Arch is best in the last 1-2 hours before sunset when the rock turns deep red-orange &mdash;
+  consider swapping to a late-afternoon hike if you'd rather have the light than avoid the midday heat.</div>
+  <div class="decision"><b>Decision point:</b> Arches parking full when you arrive? Do Canyonlands first (rarely
+  crowded before 10am) and come back to Arches by early afternoon once the morning surge clears.</div>
+  <div class="footer"><span>Project Southwest 2026 - Expedition Roadbook</span><span>Day 3 / Arches & Canyonlands</span></div>
+</div><div class="page">
+  <div class="daybanner"><div class="d">Day 4 &middot; Tuesday, Sept 15, 2026</div>
+    <h2>Moab &rarr; Monument Valley &rarr; Page</h2>
+    <div class="stats">~275 mi &middot; ~5h driving &middot; Ends: Page, AZ</div>
+  </div>
+
+  <table class="tbl">
+    <tr><th>Time</th><th>Activity</th><th>Notes</th></tr>
+    <tr><td>7:30-9:30am</td><td>Drive Moab &rarr; Bluff (Hwy 191, Wilson Arch en route)</td><td>Fuel in Bluff if needed</td></tr>
+    <tr><td>9:30-10:15am</td><td>Drive Bluff &rarr; Mexican Hat &rarr; Forrest Gump Point</td><td>Photo stop, roadside</td></tr>
+    <tr><td>10:15-11:00am</td><td>Drive to Monument Valley Visitor Center</td><td>Pay entry + vehicle fee here</td></tr>
+    <tr><td>11:00am-1:00pm</td><td>Valley Drive (17-mi scenic loop)</td><td>Dirt road, ~1.5-2h self-drive</td></tr>
+    <tr><td>1:00-2:00pm</td><td>Lunch, drive to Kayenta</td><td><b>Fuel up in Kayenta</b> &mdash; sparse after this</td></tr>
+    <tr><td>2:00-3:15pm</td><td>Drive Kayenta &rarr; Page</td><td><b>Clock falls back 1hr entering Page/Arizona</b></td></tr>
+    <tr><td>3:15-5:00pm</td><td>Check in, rest</td><td>&mdash;</td></tr>
+    <tr><td>5:00-7:00pm</td><td>Horseshoe Bend at sunset</td><td>0.6 mi walk each way, $10 parking</td></tr>
+  </table>
+
+  <div class="box warn">
+    <h4>Monument Valley: fees, road, and monsoon risk</h4>
+    Navajo Nation raised fees Jan 2026: roughly <b>$10-15/person/day plus $15-20/vehicle</b> for the Valley Drive loop
+    &mdash; budget $45-65 for two people, cash preferred. The America the Beautiful pass is <b>not</b> accepted here; this
+    is Navajo Nation land, not NPS. The 17-mile loop is unpaved with sand and potholes &mdash; fine in your mid-size SUV
+    in dry conditions, but <b>July-September is monsoon season</b> and washes can flash-flood, closing sections with
+    little warning. Check conditions the morning of (navajonationparks.org or ask at the visitor center) before
+    committing to the full loop.
+  </div>
+
+  <div class="mapgrid">
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKQAAACkAQAAAAAxzrjsAAABp0lEQVR4nM1XSW7kQAyjGrmzftD/f1b9gHoBB5QvwUwQYBAdUnB7qQMtUxSlLuPf1a8vNoHfsVtV5+SoaszlrODSBqyGjdLz+HPcD6CIW4RxpDOPO7gADlRFnYbP/yK8vtl1jtsgBnYH10KzmnjPvbWBWy6AnzYa4P05LpwFBZti5GBrA5dQJDYxG6TEFVwDiVMS5mctxSsQlklqOFniwbYYAkJJ+OAOLiZUS8GdBO7wK0GAZJhM+pbyhpFY2LBzCdkrfqYWVQ106VRDGz6J9AuaIh2umSTu6IySnrQJA7/B7wtXOHGFifvczu2OHhyBURGvzAS/hAsOEdODho8VXKSSzfgEPO9ZwP2IIg5VLF7wsCKQpTp24ky9QWI+YaUPvXHcnLYcaZA7daEn4scmVn3HSJGlZZqaIWXJ1+1RsZiKi4RXfJ35cqY2kGi3fD0L0zASefB3/KGqDi/UaPo8A88Kv46VJ2M5jWXu1FtlgqgMUw12AVqb1w/wJirvIM/OXJ3FoprARaOttXnyCufdaaHqBL/V3xD7USQ8uVvI29ji3+sX/8/6AwtgSWim6GxNAAAAAElFTkSuQmCC" alt="QR to Wilson Arch"/>
+        <div class="mc-body">
+          <div class="mc-name">Wilson Arch</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Wilson%20Arch%20Utah%20Highway%20191">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKQAAACkAQAAAAAxzrjsAAABnklEQVR4nM1XwU0EQQxzEH+ng+2/rO3AU4GRsyAk4AV5MKdbKfPw5hzHyZXx/ZyXHy6B/3FbVd04B1WonnAFlzZwCICwnnDlV1TjdKF5cGrCNXZMhwm0+5cIX8/rPAsNlz5gF3Bh2hTt8Go/4d9xy5WCfZ4D8N7IN0cgRVpP4gv5wlQSliwH3cQGD7AhKXBR7/t3RWfsCziHPrC66Y1+gwGZFiGStrTHAzxlo6Z4KzqDTZrBtpO8saQHQPMxREnEEg/iyDdNl2TX+KVICVM2kcP1Cg9S0nQSjxwijh09eBqYyivSHkv84incQ0LaeUu/jisEj+MVW75Dygqi4z9O0ks8AEF2SBjkHT0wAhaHCkS+a3UDYg2BTt9pKV9ATLUYzLGLHVzPBBrDyUt25sUL2H2jLrYzM0cUW3vJdQM30F1CpU029hI9075xwjWV1WRtfzg+aIEBVa/sD3RmcfxsvDfxzjyuBtHoblw6hdNre98hWodluO8VPbzOU6H4korHrSWdWcA12kVgs1sv9THjD7M9POvJyp76w+U//p/1BndNSd7siMHEAAAAAElFTkSuQmCC" alt="QR to Bluff UT Fuel Stop"/>
+        <div class="mc-body">
+          <div class="mc-name">Bluff UT Fuel Stop</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Bluff%20Utah%20gas%20station">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB9UlEQVR4nNVYQa5aQQxz0N87N+D+x+IGzglcObRd0S6+smhHAh6zcGYcxwmU8WnN4+M28O/tV1UXZgqorkZn4xCfNoR+amAZpWyc4X8BRWAgzKA17N04xAfQ5OA5YIv9LZzHX/f5AgFB+TjF/wKMHqiRGC6pjbv8lgu/D/1ek/tc4cNZlCQmkKInW3f8N7omSQ0/gl9Vh/zAgk3SoLX3EXR5fqh6C0DdlLtg3p4fKVhLAJkrSDw7P8IHVkEWSZi6zq8SQq4nXimAZPyQH6asHHEmyQ45vOQHtmha4UcQJV/i04wjB1rcGJf8I7pRcL3agYE8HuJTBKNQvqlHLnPnb4P2NDhvm1PFiA77O4GON3DbGCaR7vwf6ztOXTkSMhmhXuqHScLyv183yGH9viAV08FGRKaU7+H8Ye3RGQE59ibHLi7174Cu6UPpXjG5U3/QAkb20K8quK1fp7zSHbeFSaf80AwxOb8c6DT4S3yF9tAfows3yfNlfh3pvKe3PK6HXvZHx0HXfN7VFTld9hfEEfZt2dmYx/Obk9nlafN9qn+kAS830X+YOvUf5twNt/JSQzHo0/mBEU+4D0fpj6f6R1p6pPlWaL6czp9ZBY2faqBfDF2H+P45gfbAmEzrh/w/MFV4VqfpPnuH0YYOfx/h0/pv/h/4AelTjBDxgVh4AAAAAElFTkSuQmCC" alt="QR to Mexican Hat Trading Post"/>
+        <div class="mc-body">
+          <div class="mc-name">Mexican Hat Trading Post</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Mexican%20Hat%20Trading%20Post%20Utah">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB7UlEQVR4nNWYQW4jQQwD2cHe2T/w/581P6BeoKDk5BbsYaHDZjAYjPsgq9kUSfu0frrq48dl6f9bP+fcOjp1VPfoXBbW6qvd7ZZlS614FrK4r3MlR5H7SnkvbNX/M8/ScZVKfpX/tc+/1Ffuc/3cLuvOwi7+Eo+287Wwhv/pI70h+b5K8rPX/1w2Byue5vNa/2onluNO8ibScn0N5aNWh410tIe/qKgBRulYScub/XdPSbbQQyGzkb36UgCdu2XOIFnFJ4O+OWhxxs1ZL/bfWIDD2QIN07bZfzKz2xATeeN9F59AUDbAt7iX+d9TDxPombQWx7ynnxfJyS3fagUvuN7UzzC5sAYP47GuD0GTh5igE9ub/hgr9SDKx07BoWfXXwR7GOTuQQqJW+SPhz1CeRiBUaDV+ZWDv/BGjFB256uDMOPBNjbAQG/2byxRsAYfGIPZnK/WjcopJi1nEtZm/ilCxNVM76uUM2liU38CRmO+JIkwYav6KQf1H2OEnhjaJv8FaXqIyTewkeX8YMLhOzlMmFjtv2Hn2CR7mDS0WV/YLfiADtl2JmA5P/cQCJHA4xfrf8zPlZzHrpfiozrq1d9fMjeoo0XD/uV868nOZE9qs7KMf09GRHomHq72L+g/IX02Multr/755f8PfALZjLQh6ypqRgAAAABJRU5ErkJggg==" alt="QR to Forrest Gump Point"/>
+        <div class="mc-body">
+          <div class="mc-name">Forrest Gump Point</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Forrest%20Gump%20Point%20Monument%20Valley%20Utah">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMQAAADEAQAAAADo3bPGAAACN0lEQVR4nNVYQYojQQyTi9xVP8j/n5UfqF7gRa6ePSwzNxtmm0A6HYiwLEuuROL766wfvgB+9zcRsQHsE9jnRAR2PVqtOEhmUvKbQKRY91QvzgsI4g19IqmNqKfBIUZP7Iy9k4JgGmdwjpJbB4HN94XBRH9AiWQyIX/u709kAPzn4QH46a7HF5QJMCmXRj9SO28wa1IZgyFQkOrGQRYG5XvVBFXDVjcOrQA804qqK9VfT946JNFmQBKc4C3hX04LW+6N7/p1DcO4DjdISpk4d0z9ugbNnPGqM6YN3TgvYAsIvPMAeSJ3TvgoLC04ElSqk+QeDcwpYDdI+WVM+4E1sZpxJN5pNYKtwVY6Mj9KW/XX+Fh1E/NDGxwLwahVHjXAW6UOyg/o+ZH1PYDjatwfV3ZJ9I3a+0PXYeupOm6qDuCwft1D9Hx8+rS6cZB3Ng101W3u1M9blovaD+rudkn9fg2ruSTnl5XQ358FITfwJrghbiQ3vJmuVhy4Fs9oZVCVo8vjasaRXc2sOb2NV72a2HesMOPUClKbyIRf00tIgZWVqkQ3MD96DkDyuN70zok9JMt4anieGLoDu5px9GzUDp8bR7DW1d4fmaqrAhN3F9KJvaoOQE5T52hVZ8DVjAP8Je7ZeGbyhxaC7a0SwpVM5M/rLoVvr4cnkHXAC2thTZyDgXNOgucwZAYH/qdw4viI+vip25UTvCW2kyED+dkZ/NQijwm98Wu1VmW4k1vd53p8f/2n/4v9AVZRBugO4vpYAAAAAElFTkSuQmCC" alt="QR to Monument Valley Visitor Center"/>
+        <div class="mc-body">
+          <div class="mc-name">Monument Valley Visitor Center</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Monument%20Valley%20Navajo%20Tribal%20Park%20Visitor%20Center">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB5UlEQVR4nNVYQU7EQAzzrLg7P+D/z+oPnBcEOQWJwyKB8AHmsOpGK3fqOPZ0z+DZ6sfTMvD36uecqq6uqu7CKReC+JylqC51QT13IYX/AhziwgUeVYHXFsK8Vb0CBISu3+B8VdeAaExB+s7vf1QfgcetLZCoLcTwz5xl5tNqgFcKH+MF+RYjzntBOXxC0JCiLEySEoP4WsEvRd6/SCKJD+9dmPG+SY6IJD+jkYw6pOkiw/xrCJoZP4G5992i+pG2BYI//EBJ/sd8G5lDq8nfcvgPoKAybB9Yq+AZIcm/APOCFRG2E1F+4BlY8eNGj/aXlqVlP24tPQ9R/cu4HlstN3QPkvqhDcLYGO4ErAUF/UGOl9ukzZDcimh/ZXDaJrYbMmnJ/soJ4Kla9tcwkv3Vhztb/HK7o/vHHVxmae77JPXzMPwpNV7Bskp9h1y+Y7CezDH7Dpm1iag/c08kazvOeasohn8Gx5TUoIlDlY+KufM5rHh648v9HiE8z9H50h4ZNnqXnLC/caPdLG18bTF+fpO77Ot16Ox80eTfJy1fZf2fK9A9/Gx0pfdPh5dxPWQOAieB0u8vqgZUpzDTTL7feXWXcNUdMj1X0n9o0zHtJgqz7If9mXadec/HOwOC/oMn69/8P/AG+4abZZ5Ox8gAAAAASUVORK5CYII=" alt="QR to Monument Valley Valley Drive Loop"/>
+        <div class="mc-body">
+          <div class="mc-name">Monument Valley Valley Drive Loop</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Monument%20Valley%20Scenic%20Drive%20Loop%20Road">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB4ElEQVR4nNVYsW0DMRCjjPTUBt5/LG9ATcCApwRpghQBi0Sw/f8qTvojeTx5Gd+N8/h2Gvh782utfTbOyV0e8i3Gpw3ocB8IpO9EKz5MkDQtinCWAKlW/Lf5PUuLOsLiL+M8fp43eNZzHQuqxn9L7I0lGLnCeyZa8ZcX8JmUOw7AVw/fDJi2ZYPKndXkD2iZUqgk3edefEGaBQDRgZfV+EhKIqrkKDBHDc39O9rKMrAZkUHN+PS8RKISkqKAbv6Zj7J1z6VZH+AISwLkCEGDcBVfXN5k4wMGUeW/r4OZIT7C1uSpGl9MeCZVQkRW5Y+i1wBLMiUiCariy/B+ClDeQ2V9GZed4eeHhXX5z5S2r0J0EWjWT9HJScpalkmF7uZfaRmSJI8dpFj3/NcHGxs+JBbPiX9V+xOnbo6/yGagUBdfRbmTnCtjq61fj63EZO46XXwNxbkU6ihpqvKf4X16xIxAkYRV/Usfxht4sxz6+3d4ky43ZtblD6dfnup2N59cVfnjlLh4+2XQJKl7fpGi2v0SsLABVfXr7H36rDltBOjm+WIRfB77bHEZa/0mzuPn+RcXntzp/iU9d/n8hfGYdCjp37r+y2ls0/xkofh7l/9I2xOI5ygw56RifVv//P+BdytRrzDKDZXnAAAAAElFTkSuQmCC" alt="QR to Kayenta AZ Fuel Stop"/>
+        <div class="mc-body">
+          <div class="mc-name">Kayenta AZ Fuel Stop</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Shell%20Station%20US-160%20US-163%20Kayenta%20AZ">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB6UlEQVR4nNVYQYocQQyTl73LP5j/P2t+IL9AQe69BJaQBB+SHuimzeAqq2RZM2V8d83Ht2Hg34tXVaMbNTOYqt7AXX7awKhAvBr2EzisqxqNEQoQ0Bs4y//59WxT/UbD/bf7/EV8LEyhhy79xvf/KO5FpYI8ptwbuMpfLoA/hQbg+yo/nIuSqCWPmIDu8hOgLEMmKOX9OL9JJK9oiMwyd/mVxBBF2oIXocP8sHIxdZh86rjcP7IEreAvZC1c7t+QwlBHdhatHPghPgKDi2kKclY75Q+d481CzBpmzvgQf4H08ibY+Bx/KbzcxEGI+Vzio/AHJHMA6eS08yV/nBoytbazdI2/mZu9c3H17hD/D6CgznR5V8me2Xl5qQ/cQ3jkJ6Wkme/2r4Ln3YCm0wVPPcf6ySjPo//KSZzyB0oHB5hMsvv+ZSZW6ojA8Vr/9QXJ49z4zOHL/nX0ZuuIOHy9HPJ/qAGKL7RD13r5jj+fAOMI+c5tpjXI7dQ/CNG4AL9EPcYfj/xnumu9XCbOtX9z2mBVjgZP5y8Q4uzRRnpiry75QxtNtOLMO+qD951/xuLPLSINsM18On+JdZ9mPErkQXHRt79fGNMPvKbeQpd1iY/XmsSdMCSNETr1t0jebat9hJ53+es//3/gBwTsryz0hPpPAAAAAElFTkSuQmCC" alt="QR to Horseshoe Bend Overlook"/>
+        <div class="mc-body">
+          <div class="mc-name">Horseshoe Bend Overlook</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Horseshoe%20Bend%20Overlook%20Parking%20Lot%20Page%20AZ">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMQAAADEAQAAAADo3bPGAAACRElEQVR4nNWYQa4bMQxD6cHf0zfI/Y+VG8gnYPHktOjid1UbaCfJTOABhpFEkXJG9P2xnj/ckP7tO2OMOeda0pDmmtJkSWdxFCeuqBKVnFTtpecozpc0zJdZr3pl7VWWnqM4T5/nTPn9quG5rPmXT/vzHVMWr6HxnmPD6DhOSivyWI6tcoolncUZGVIX6LdjSX6f5huHTbsa4pX3Up3ntUW6KpKrOLFap3HE76dxXLItAeXz8SjF40vVHeoQky7kjYAsarQzlvKN+oQ0EcyOyihQ6jxOmcJUfcpDWB3UcxhHJItPyF+IxrqAE5qnIitVBAPIBV6HksBm8NIOQbHqeN7ciiajbO5KXemfUPy46Yb6kMK6wOtSBV5/UMC7wmttCd2iXaGDIHhd4EGE5EC2dEQs1en5YGHUnu++LoLR1Pu0zynIWWfqZzQfH3oO4xgfaBfiCiR1Ol+fpjO+Q9sgQ+jPcV94pHdmFpKgJU+bGh2fd4TS0C9x9XDQcV2bD8JUAFKnDKOr8zyonqmZQdK2ikCc7x+GuHrp7Z6tR5ayRq70T7WJFnTD6hDtG/NBw0Dp3qFQqyv65vrFBF4YBRP2cxRnhE1cS4DWa1EkOsmn96f4D34N7ZgQUDoYfoPXGNt2uZ4U+HJjDklTYXcO59bvC366x/YGavb1buuG7uzatI9+5oMr9RFx9PZn12ev1g2cYKr73XQ7H8/XviBrrxrRWqRvXPAfI2lhjOvtIydEoa7wzbid9wzS25LT9UF3vj3+0//FfgDq0epDYV8NeQAAAABJRU5ErkJggg==" alt="QR to Banner Page Hospital"/>
+        <div class="mc-body">
+          <div class="mc-name">Banner Page Hospital</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Banner%20Page%20Hospital%20501%20N%20Navajo%20Dr%20Page%20AZ">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKQAAACkAQAAAAAxzrjsAAABmUlEQVR4nNVXMW7EMAyjDrdTP8j/n5Uf0C9gQaVDgXarhjYBDNsDoZAU7ZTx/TmvHzaBv7FbVY2uOjhAP8vf48K0KQEkZsxy5SuqcREU1CG7eo+dA98HRKXkFX7fM7JxNwpGL+G+AAu4BRk+51n+HrdcAL9sHID3hh/ykKlS8UKWC36ACVCmaAk2wC1cTi+LyFR5V3A5wIJkQ6A2+gK2h4v4YLjY6TekRKSHNZQoZOzUK9oyLUY2bfkB6Tc4iTNuwxK/SoGeSYRb042pFY94ImOPHR7siCXEC6IyrujGYTY9N36Lg1dwEbUCLj52WOKBGgvDmYThDR7eUFPwuVQxXPms5DqSYkjkfCq45N8X0J8HRqsDH+12+DWfIZXHHUt9wTg2CTHhI+3lOp9QH0PEbju4ngxWum5abiXP3oHuY6LkHqsBa+cxxmPhd1pupd5KNLZqLHah2Tv3BzrSJRgSPcP2nh+YuHk2dvL3/WDdBeqADxtr90lchBoqt3CuHVyj784N9W43OqG5dB4zN7QIN8fHSr/VP/vP+gDPCUcDh3eJ+AAAAABJRU5ErkJggg==" alt="QR to Page AZ Hotel"/>
+        <div class="mc-body">
+          <div class="mc-name">Page AZ Hotel</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Page%20AZ%20hotels">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+  </div>
+
+  <div class="box info"><h4>Time zone reminder</h4>Utah and Monument Valley (Navajo Nation) share Mountain Daylight
+  Time. Page and the rest of Arizona do not observe DST. Crossing from Monument Valley into Page, your clock falls
+  back one hour &mdash; you effectively gain an extra hour of daylight for Horseshoe Bend at sunset.</div>
+  <div class="decision"><b>Decision point:</b> Monsoon storm visible or Valley Drive closed? Skip the loop and view the
+  Mittens from the free roadside overlook near the visitor center &mdash; disappointing but safe, and it doesn't blow
+  your schedule for Horseshoe Bend.</div>
+  <div class="footer"><span>Project Southwest 2026 - Expedition Roadbook</span><span>Day 4 / Moab -> Monument Valley -> Page</span></div>
+</div><div class="page">
+  <div class="daybanner"><div class="d">Day 5 &middot; Wednesday, Sept 16, 2026</div>
+    <h2>Page &rarr; Grand Canyon &rarr; Sedona &rarr; Phoenix</h2>
+    <div class="stats">~365 mi &middot; ~6h driving &middot; Ends: Phoenix (flights home)</div>
+  </div>
+
+  <div class="box warn"><h4>Still your longest driving day &mdash; and it ends with a flight</h4>No fixed morning
+  commitment today, so use the extra slack at Grand Canyon rather than sleeping in too long. Don't book a return
+  flight before ~6-7pm.</div>
+
+  <table class="tbl">
+    <tr><th>Time</th><th>Activity</th><th>Notes</th></tr>
+    <tr><td>7:30-8:00am</td><td>Breakfast, depart Page</td><td>&mdash;</td></tr>
+    <tr><td>8:00-9:00am</td><td>Drive to Cameron</td><td>Fuel here &mdash; cheaper than inside the park</td></tr>
+    <tr><td>9:00-11:45am</td><td>Grand Canyon South Rim: Desert View Watchtower + rim overlooks</td><td>Unhurried &mdash; this is your extra time today</td></tr>
+    <tr><td>11:45am-12:30pm</td><td>Lunch, South Rim / Tusayan</td><td>&mdash;</td></tr>
+    <tr><td>12:30-2:00pm</td><td>Drive to Flagstaff via Williams</td><td>Fuel in Williams/Flagstaff (much cheaper than Tusayan/Desert View)</td></tr>
+    <tr><td>2:00-3:00pm</td><td>Oak Creek Canyon (Hwy 89A) to Sedona</td><td>Scenic overlook stop</td></tr>
+    <tr><td>3:00-4:00pm</td><td>Sedona stop</td><td>Airport Mesa Overlook for red-rock views</td></tr>
+    <tr><td>4:00-5:30pm</td><td>Drive to Phoenix Sky Harbor</td><td>&mdash;</td></tr>
+    <tr><td>Evening</td><td>Return rental car, fly home</td><td>Traveler A &rarr; Chicago, Traveler B &rarr; Miami</td></tr>
+  </table>
+
+  <div class="mapgrid">
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB40lEQVR4nNVYQXIjMRCiXXtHP8j/n+UfoBewRU9yS+0hxSE7dtljHZAGaFryGN9d9/XtMPD7xmfm4B7cmTsHc3agh08bF2/AIC6oDNTwYYKkiSDLNjOgFv6f/bz3fYwrDH+I8/onPo854JVxeZr4L8ACdMDwP8OzAy388QBfpDzXBfju6ZsLJGzlJvax1fQPqLDkWEnK7yY+1pQSANEQlWmK+CDlsEJbMPa7h6/le0lKcT0zNPkXseqKhKC9afLjYCKkM9jYZyn6U9zIYZQIvLr+0cPNimBltib/4zEOLi+SPRN28IFi/YJQLLMqM0J0+QdjGkQFfvofTf6d9Yf2cL8Ss+t/rklTWnkn5qrrV/ptTCPERngeooivr6IN/ZvXVf8zZRuOdvWhp8u/Y0nv3mHzfyeo1i+2bcU/aQTxU5V/PtHjJN2a3/X8x9KTOaJGd/1YVY3HREqtVf0Ppe/mlSrYvK6unwm4zPA0ym2VvfW/ACkJfYDBwccAePf25/DmZkjZlMs+pZyfjn9i/kjsmLVavwjfqdzlPp04GnfPL0fQOZhPN932+QUKLxE629EUXfd8gex6Dq59NNuCy+fKuTkd8c57iary45TWk86RNu6p5gOyeUuEhvtsIJr1O//5/wN/AdYkt3+yXAhaAAAAAElFTkSuQmCC" alt="QR to Cameron Trading Post Fuel"/>
+        <div class="mc-body">
+          <div class="mc-name">Cameron Trading Post Fuel</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Cameron%20Trading%20Post%20Cameron%20AZ">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMQAAADEAQAAAADo3bPGAAACP0lEQVR4nN1YwY3kMAyjjfvTHUz/ZU0HdAVakM49Drh5rQwsNhNMggQII4ki5YzC/7c9P9wAfvadMcbae2NtYO8xBpYvoRcHxSoKBalEUtS5NFtxJjAWFlctDmzs10Yu4UZGuffC4CpoF9Y3n/b5zlbt0sYA+MDgRn1YAsliqVQ36jMqMfy7bYDv7ni8USWBRdH/vqT2vAEUjGBCGLR8VDcO0jGuUM5RYhHd9fFj/fo0DRycHKDpMJtxgJIKglIXPvlTezx4fkSOJQP2581kc1gROaOW934cQ5ShrKFWU9AJVDsOJUv0iQTF0O8C3+SauE/dOo6nrD26wGs9CXO6Uqcb9ZGZnJDcn66U+6g/HvPNWpOD9SBSdEXfop1p0EqB4LhmM47sO0GwXsu7kdTtpy9goTg2sDYheFyA2v0UFlD36DGEuOqN+tRjO65LbPyp0+zGUTomTEu1Ig939MCEM8kcTWT0iv/IfZNmNcRfp5vNOPToYT2I9qRbM/3OVpwJvCW8uIBa2NvjPNQ+9/4B3EFvnw8tUnvwDap5/QMzWvHtKvuP7SeyOrtxcKaEszwJp6/0Ka3UHj0SS9TBHqH+vNEDgfOWfKWPbvgpGOd2bSIIbqMLfkpLzZlBjpzGFS7wIDyz7Fi3Pfke/Z7NOPDrmwbPiG2QG35KE0Fn5YMH9BKvCciz1TPSW3i6cZ71tl6LDs2fK5LCC98pHE8+T1gKcNzoUn3KUMmW++cs72YzDs7w4Qk7FuRRvn89N37Zd7Ev7GkUOjnaarMAAAAASUVORK5CYII=" alt="QR to Desert View Watchtower"/>
+        <div class="mc-body">
+          <div class="mc-name">Desert View Watchtower</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Desert%20View%20Watchtower%20Grand%20Canyon%20National%20Park">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB4ElEQVR4nNVYMY4jMQyjFttzfjD/f1Z+QL+AC2pS3AEpWewaiJGokGxKIuWM8Wmdr49m4PfZZ+Y6czCDmXPmiqHonzaI+5gDA1YMNf/fwBBHxAF1ZY+hjdt9hkcD8J3v4vmfpeGBxlfXP0ybILmb3ga1/I8Dyn+mA/DVO/+zJEFgPvuziI8UbJAYAAV1/VsbAzAsJ5TQwx8mRXixsXYDm+dHTg0njhPNdPX8QiBHIApRCFCxPrHnd8pIEJPjMFDTv4J6Es3c4Om2Jj4MYUoyoNTO3qXHbxcwh3d6ODcAlA7u1r+xTbA0lO89fL4Q1rwMXmneJYm7qC9wQA/0QX8JtMwPXLcMi6Z6oHL9MCWUa6R7Lab6u/2FtG3y6k00E7Gnjw72nHDDdRS5ed3V/HIbd9ktVASqml9J/5BnmqHr3ymXyIq3hlbImvn1JnZ7a9Hq8g8eWkBYerVr0aniD0VQVgCWTKv8g+1fbG5Db9He2Kr59Qq70mOrZ9X8Mn7XZ8afdxFV68fB6I3TTtBdfUcmKj8UlARvMXXnZyLw74jlQFT1DzLOM6SE+7Fzevf9coGcvMKgPJVear4vEP5J02YSynjYrR/uYJUAEYJsqvIDHuV9HkjJQASg+D7Cp/Vn/h/4AcEaq3MGEkQ5AAAAAElFTkSuQmCC" alt="QR to Grand Canyon Visitor Center (South Rim)"/>
+        <div class="mc-body">
+          <div class="mc-name">Grand Canyon Visitor Center (South Rim)</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Grand%20Canyon%20Visitor%20Center%20South%20Rim%20Arizona">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMQAAADEAQAAAADo3bPGAAACU0lEQVR4nN1YQY7cMAyjjL3LP8j/n5UfUC9gQXn2UGB7qgwUDRbjhQOEY4kimQnh56vWH24A//adiNhVsXcVqiIC21uYxkm5dKoC4tliFntrjeJ8AZF4uJEAd0a+6C1cqWi8+e5nC6zE/tun/XB99WcR2NwIRWLnBRwopYSkzFQmRPUWZ3FCAbfmt6uAfKf7I4nlhxeItwD2FsbrBiRFtDCkVwGp4bqh+yKQBARmJlOJ6f6cZ38ADGpWmAycxpFOP7ovhgOv1A3+/j6SSe0z0bozXzf3w2BJkALoIl7AIfokPbFIwzQVOI7DZLpW9Efrg+vI8f6oz+MDdXNI02Iax3f0QhWUBWHvB1G153XUFAA9MdZR0Yrgg61hnHTl2MrjTlmE0kO7pnFowvkMZ2qtB57YNY2jNAd6jpKH1BbUNYoTqqf/eYEHYKjsp6Xh/AYR/v6eH6+Wtj4fL/AAVhtrTovppf7QqmZWt/ZYvGnGcdwXUrYBNkR6Mc8v+I+H0z2ypdJp8TjdGsZhy/RhtpWtI9Z4f5a57Gig2q9z/C5svHs6xx96WXaUrprpndY4zueDPPrZzHaD2io4XbcNBFCOcZWJl9py3l6jOOiXH1tpH8Sr+X0hv8k20LxriLafG/mNTjr9172hfUI3ci+zA1UH7ROyWu7WMI6vk0RagNyijlZrGAc2tfbTbhB7veILOq9yx0c/6wUcFy0dQ4/vfNvRGsVZn/UJVmYWdrQE3dA398Ol62HtNxRd6g9bCtqLmhIGXRf4lh5OG5zohHDhfS7+s9/FfgE8PP5rHRnN1wAAAABJRU5ErkJggg==" alt="QR to North Country HealthCare (Grand Canyon)"/>
+        <div class="mc-body">
+          <div class="mc-name">North Country HealthCare (Grand Canyon)</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=North%20Country%20HealthCare%20Grand%20Canyon%20Village%20Arizona">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKQAAACkAQAAAAAxzrjsAAABmklEQVR4nNVXsW0DQQyjjPS8DX7/sX4DagIGlF0ESJAiUZHcF/93BX2gSEou4/PqxxeHwN84rarT3VVddc5sV3BpAwf0Bd/93P4eFyZIIo9ozla/x317oQN9EfUDhMc3uH3a7IJxlnAfgBUO6phGz3YBt1wAPxw0wHujbllUwJWvbLWjB0RbhqkoA9zBhQZRet5eeVZ4oGkFXbEErQ39IrAipFyVGnPs8AAFXQHMN7GDa9EmHd3aI4oF3AcKOiXUuTS+qN7IM+SuGplJchJoqW6CSTqgCOgWv4Cih7wUxWlJv4oE8o6LMYrY0S+DKcZxZq68xS9TOAY0lITrnVwXKg5OYLLcW7kuFA+S69fd7IMd/coJB4Tg6cVr+nVMPBXLnuSWfhHhxnPz1lKuc8IXuXba0RoPfJo43TiimyDe6W9KV3NCMs7b4jeL6UITEUwCb9WNE2XMb8ystlQ3PyMi/JLhY6VfoDKTnathVHdxaf6dpcZVQU4J96b4PrzByxVPa2+eVBTWd7FwDnfmdQQzQ84rdHb8Vv/sf9Y7OBdOIube940AAAAASUVORK5CYII=" alt="QR to Williams AZ Fuel Stop"/>
+        <div class="mc-body">
+          <div class="mc-name">Williams AZ Fuel Stop</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Williams%20Arizona%20gas%20station">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB6ElEQVR4nNVYQY7bQAyjgtw5P/D/n5UfUC9QQU2AAsXeykM7NuBYB41Gokg5Nfhp9etHM/Dv2avq4NSp7m6cc9aQ8o/h3FuDgcB9U8r/GyjiqPsQNSDWEM/bPJSmT+P8lZ8/1/v77FaxJTRP2P/gdIEcZwhzbIj5ryls0n+vBvjJ4ceLGhhBA4o2xPCDIcAZeSeC0r4H/Q9o3AuA9he8TTB+4nvtMXyIaH4wkt3a95DOj5Lxj2MHRiCdJ5cgGb849riXxlvYGMyPjBfCN1zcfU/ypwx8kIJbwFmKxk/RNV6YmqVd7aR/ODuu683/bpjEj0hvQtKta6qIxi85J18ecrmJoH7BccNHGNfBTzdaMn7MOPUUFkiK9u8Lj86xKOohUSvBVHR+4Fh7uQgdnyDIby/oqIQHjUGxuweV018Ml3/MQtu9stIk8QPD0t3l+erKQVofdUXXjpf/o/Fr8X5Zx/q7DR3mH1zomyKW6KL9qxVGc4NLsLNQEp94aF05QJ1DfHyY6HyuOzIsP++cYjnIzm+wvngtOrP5B1bBVhxXzuiOy36/8PL+jX1lMtlfNGbctOM2Tuef9r/saYTSchbk//d9nI+HOPYRcAh1+PuRprl7Apci2V9dhcIZfz02uqb45Pi//vP/B34B8xyoozgx6GUAAAAASUVORK5CYII=" alt="QR to Oak Creek Canyon Overlook"/>
+        <div class="mc-body">
+          <div class="mc-name">Oak Creek Canyon Overlook</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Oak%20Creek%20Canyon%20Vista%20Overlook%20Arizona">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB5UlEQVR4nNWYQY7dMAxD6eLv6Rv4/sfKDegTqHjKLAbo7KpFa/zvOF7QCiVRSlbpp3F//bgt/Xv7a62te6W7177r7t6Yw3c1RXcfOcp5N6bwP9KylkrRjnZdszHMm3Xv3s9WVv4G58/x6fnW8qPz3FOrNjuD9lfk5cfW0QW+Moe/akHP93ElP1P4KobjuFQlrlWVOXxLTuRUmRX3k/jiH0MSzxDo8qT94RJVuSp91ig/qeQ1nSPMCTVrfwnDk3KS4IJJ/LL54Wjjh/bAJL7QNRz7Bir4c/x/tORHtXxE7h6RwHP5q0p1yEgsLFwwaL+Iz/KbB5zWHhiNH5vcTYhUMTNN6kMR/2/iIj3E02h8FglrV5on0m00f4VLq6vw6+tZ/Um7l9kQVS3V4/qZlmaUgiSbzC/JlLCia1i+6PTRZP0yzoUiUg21G47/AAg8XBGus/qvVsyWCLfADet/vqoLyo+TOxcm7TfihvS36VTiWf6VxuYRTOsw3D/4q8JTHXFx0zWKH3SBEsag/Zmtv0UJJjxNhRdyN4e/uv/MyuEud/ciY+9fIptM69DCRu82qj+iLTG0vH0n8jDbP/TYROl+1OTg41n7Rent5pAFNWyW//SKg6rVZ1jfzDsF0dl1bDR/13/+feA3UqufGIji9pcAAAAASUVORK5CYII=" alt="QR to Sedona Airport Overlook"/>
+        <div class="mc-body">
+          <div class="mc-name">Sedona Airport Overlook</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Sedona%20Airport%20Mesa%20Overlook%20Arizona">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB60lEQVR4nNVYsXEkMQwDb5yDHWz/ZakDsAL+gDoHP3MfmYFfgdfLgMKCECheND6ten0MA78vHhGJyMhCARU5gb387EZB0pMPCj2Bze+KxAM8EITMnMAyb9VRyJNo6id5/hVnSHWeU6nQdv6+GR/qQUXnBLbyRwfAv0IF8GzlR3vdB7pB0f9qK/8XskDBtHcWDxB+38OvZptyAmJDJME1/DAtEOW83ULTB2wxvwiJLQrdHP1rE7+kC1lN+UXCJv428oFOUvcDdvkXoCbQbHubwE38+K6pN3CRCa3yQxdWVzp+TrU38XMKDMnih9W/qx9YoXPSBNI7ruJvb2GWps4N+mUvP1uG76frbKdb1T+ug1o/hj907eF/oROZxUpLNILQ6U3/vIsugI102Fr3H/gEmH5Jvat/ubCw98wWLvKqfmQ7c3NxI5gzvNkfYcHoTT6N/9rFZn/EpHZV5yTbiTb1TzNja572az/aPb+QK2pfdme0S6zqh3pfgGhq5jK3i59zfbsfIBup28Du+eVwb/l4n038MffPw4QSwMn2Q2vzF9zSacVYQb49jIhW9UNzYlLsFL3L/9f8LQ8wyuNBSeD6fERWewarOp7BFucXDP9td7CJvq+7e/y8UBHIQKI8p1Z08Nmcj/Bp/Te/D/wBW0O6jMwnP+AAAAAASUVORK5CYII=" alt="QR to Flagstaff Medical Center"/>
+        <div class="mc-body">
+          <div class="mc-name">Flagstaff Medical Center</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Flagstaff%20Medical%20Center%20Arizona">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+    <div class="mapcard">
+        <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0AQAAAAAVtjufAAAB20lEQVR4nNWYPW7sMAyER4v0oxv4/sfyDagTMPho51Upp3gxsIbBgpLnj/Ku1m/X+fxalv6/+lprr3OWzl5L+0wh1l/tbqta1cWvp1Cp/l/SskrbXuL5viiEcbtcZ7ssyVn8v+Z+r1Yt1SqdbP+P1CVrjU59aU8h1n/1+ofJex3Jd04/XOpW2eV+CzH9CHGqyipXt2S7KqdP9Uj+eWb/hYxy/T9a0q6S2yVtX8X7BP3bANJdtj1wRf2rBm5bXcUj2JeT/NY0FDSo4SDNrycWUI/hl1Wi/fWoBulzb6OpKP4SrGLjdoNVVv8CeejVy3GU3x74Z4lGSoNSEp9m8xisYZkFov7V8WbAaAkH63Zyfolx26DjnwCC7Ki/RGeJ1k18Usz1F+kzJhgCyOqoPkUk4ACURNThsah/m93jskeqMBDOT6F82WQ1iEX51RP6BATJL14ouv82E4tD4vMq2f7NApPMJFDDRHb/Zuek85jgSaOofuoZXOMtpgwjLOlfe9B/lniL2fOb4UATnmPk3P7Xc/4sDp1LraNLR33C3y+NAV4OwvPR71QZaAifMP7mSIskh4MnkKLzS4yw0r73fAnsAyVZ/IvDJy8yuycokvkvZDnAkwxAleu//vj/A99WhJ26iKt43QAAAABJRU5ErkJggg==" alt="QR to Phoenix Sky Harbor Airport (PHX)"/>
+        <div class="mc-body">
+          <div class="mc-name">Phoenix Sky Harbor Airport (PHX)</div>
+          <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Phoenix%20Sky%20Harbor%20International%20Airport">Open in Google Maps &rarr;</a>
+          
+        </div>
+      </div>
+  </div>
+
+  <div class="box info"><h4>Fuel strategy</h4>Gas inside Grand Canyon NP (Tusayan/Desert View) runs noticeably above
+  market. Cameron, on the way in from Page, is cheaper; Williams and Flagstaff, on the way out, are cheaper still and
+  plentiful. Fill up in Flagstaff before the final stretch to Phoenix if your tank is under half.</div>
+  <div class="box"><h4>Weather</h4>Grand Canyon South Rim sits at ~7,000 ft &mdash; noticeably cooler than Page. Sedona
+  is milder still: highs ~77-82&deg;F, lows ~55&deg;F in September, a pleasant contrast to the desert heat of the last
+  four days. Phoenix in September remains hot (100&deg;F+ possible) &mdash; not a day to linger outdoors there.</div>
+  <div class="decision"><b>Decision point:</b> Running behind after Grand Canyon? Cut the Sedona stop short (Oak Creek
+  Canyon on the drive-through already gives you the scenic payoff) rather than eating into your airport buffer.</div>
+  <div class="footer"><span>Project Southwest 2026 - Expedition Roadbook</span><span>Day 5 / Page -> Grand Canyon -> Sedona -> Phoenix</span></div>
+</div><div class="page">
+  <div class="eyebrow">Section 11</div>
+  <h2>Emergency &amp; Medical Reference</h2>
+  <p style="font-family:Arial,sans-serif;font-size:10pt;">Cell coverage is unreliable across most of this route.
+  Download offline maps and know the nearest facility for each leg before you lose signal. For any life-threatening
+  emergency, call 911 first &mdash; it will route to the nearest dispatch even with a weak signal.</p>
+  <table class="tbl">
+    <tr><th>Region / Day</th><th>Nearest facility</th><th>Notes</th></tr>
+    <tr><td>Day 1 &mdash; Zion/Springdale area</td><td>Intermountain St. George Regional Hospital (Level II Trauma), St. George, UT</td><td>~45 min from Springdale</td></tr>
+    <tr><td>Day 1-2 &mdash; Bryce Canyon area</td><td>Garfield Memorial Hospital, 200 N 400 E, Panguitch, UT</td><td>Small critical-access hospital, ~25 min from Bryce</td></tr>
+    <tr><td>Day 3 &mdash; Moab / Arches / Canyonlands</td><td>Moab Regional Hospital, 450 Williams Way, Moab, UT (435-719-3500)</td><td>Full ER in town</td></tr>
+    <tr><td>Day 4 &mdash; Monument Valley / Kayenta</td><td>Nearest full hospital is Banner Page Hospital (below); Kayenta has an IHS health center</td><td>Services are sparse on the reservation &mdash; plan accordingly</td></tr>
+    <tr><td>Day 4-5 &mdash; Page / Horseshoe Bend</td><td>Banner Page Hospital, 501 N Navajo Dr, Page, AZ</td><td>25-bed acute care facility with 24/7 ER</td></tr>
+    <tr><td>Day 5 &mdash; Grand Canyon South Rim</td><td>North Country HealthCare Clinic, Grand Canyon Village (open year-round, urgent care)</td><td>Can coordinate transport to Flagstaff Medical Center for anything serious</td></tr>
+    <tr><td>Day 5 &mdash; Sedona / Flagstaff</td><td>Flagstaff Medical Center (Northern Arizona Healthcare)</td><td>Largest full-service hospital on this leg</td></tr>
+  </table>
+  <div class="box warn"><h4>Heat illness is the real risk on this trip</h4>September highs still reach the 90s&deg;F in
+  Zion, Capitol Reef, and Moab, with zero shade on trails like Delicate Arch. Watch for dizziness, nausea, or the
+  absence of sweating &mdash; signs of heat exhaustion/stroke &mdash; and stop immediately if they appear.</div>
+  <div class="footer"><span>Project Southwest 2026 - Expedition Roadbook</span><span>11 / Emergency & Medical</span></div>
+</div><div class="page">
+  <div class="eyebrow">Section 12</div>
+  <h2>Packing Checklist</h2>
+  <p style="font-family:Arial,sans-serif;font-size:9.5pt;color:#555;">Full editable version with checkboxes is in
+  <b>Trip_Tracker.xlsx</b> (Packing Checklist tab). Highlights below:</p>
+  <table class="tbl">
+    <tr><th>Category</th><th>Items</th></tr>
+    <tr><td>Documents</td><td>Photo ID, flight/hotel confirmations, America the Beautiful Pass</td></tr>
+    <tr><td>Money</td><td>Cash for Monument Valley fees + Horseshoe Bend parking (cards not reliable on the reservation)</td></tr>
+    <tr><td>Sun/Heat</td><td>SPF 30+, sunglasses, wide-brim hat, 2L+ water per person per day, electrolytes</td></tr>
+    <tr><td>Clothing</td><td>Warm layer (Bryce sunrise, ~8,000 ft), closed-toe shoes for Delicate Arch, light rain shell (monsoon season)</td></tr>
+    <tr><td>Camera</td><td>Spare batteries/cards, lens cloth (red dust gets everywhere), polarizing filter</td></tr>
+    <tr><td>Car kit</td><td>Offline maps downloaded, phone mount/charger, tire pressure gauge, extra water for the car</td></tr>
+  </table>
+  <div class="footer"><span>Project Southwest 2026 - Expedition Roadbook</span><span>12 / Packing Checklist</span></div>
+</div><div class="page">
+  <div class="eyebrow">Section 13</div>
+  <h2>Photography Quick Guide</h2>
+  <table class="tbl">
+    <tr><th>Location</th><th>Best time</th><th>Why</th></tr>
+    <tr><td>Valley of Fire</td><td>Sunrise-9:00am</td><td>Low angle light intensifies the red sandstone</td></tr>
+    <tr><td>Zion Canyon</td><td>Midday-afternoon</td><td>Sun reaches deep into the narrow canyon</td></tr>
+    <tr><td>Checkerboard Mesa</td><td>Late afternoon</td><td>Cross-hatching shows best in raking light</td></tr>
+    <tr><td>Bryce Canyon</td><td>Sunrise or sunset</td><td>Hoodoos glow orange at low sun angles</td></tr>
+    <tr><td>Delicate Arch</td><td>Last 1-2 hrs before sunset</td><td>Deep red-orange color on the arch itself</td></tr>
+    <tr><td>Mesa Arch</td><td>Sunrise specifically</td><td>Underside of the arch glows &mdash; a genuinely different shot than any other time of day</td></tr>
+    <tr><td>Monument Valley</td><td>Sunrise or sunset</td><td>The Mittens silhouette dramatically at both ends of the day</td></tr>
+    <tr><td>Horseshoe Bend</td><td>Afternoon-sunset</td><td>Direct sun lights the canyon walls and river below</td></tr>
+  </table>
+  <div class="footer"><span>Project Southwest 2026 - Expedition Roadbook</span><span>13 / Photography Guide</span></div>
+</div><div class="page">
+  <div class="eyebrow">Section 14</div>
+  <h2>Using the Companion Files</h2>
+  <div class="box">
+    <h4>Google_My_Maps_Import.csv</h4>
+    Go to <b>google.com/maps/d</b> &rarr; Create New Map &rarr; Import &rarr; upload this CSV. When prompted, set the
+    "Location" column as the place marker source (it geocodes automatically) and "Name" as the title. Use the
+    "Category" column to split into layers/colors: Hotel (green), Fuel (blue), Food (orange), Scenic/Overlook (purple),
+    Photography Spot (red), Hospital/Medical (black), Visitor Center/Transit (yellow) &mdash; matching the roadbook's
+    QR-card color logic. This gives you one live, tappable map for the whole trip on your phone.
+  </div>
+  <div class="box">
+    <h4>Trip_Tracker.xlsx</h4>
+    Five tabs: Trip Overview (read-only summary), Daily Tracker (log odometer/fuel/food costs as you drive &mdash;
+    totals calculate automatically), Budget Summary (estimate vs. actual), Reservation Checklist (mark off bookings
+    with deadlines), and Packing Checklist. Open on your phone or laptop and update each evening.
+  </div>
+  <div class="box warn">
+    <h4>One last caveat</h4>
+    Every fee, hour, and reservation rule in this roadbook was verified from official or authoritative sources in
+    early August 2026. Park rules, prices, and road conditions can change with little notice &mdash; re-confirm
+    anything time-sensitive (Zion shuttle hours, Monument Valley road status) within 1-2 weeks of departure via
+    nps.gov and navajonationparks.org.
+  </div>
+  <div class="footer"><span>Project Southwest 2026 - Expedition Roadbook</span><span>14 / Companion Files</span></div>
+</div>
+</body></html>
